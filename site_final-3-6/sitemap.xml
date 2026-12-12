@@ -413,14 +413,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://docteursanak.com/tarifs/</loc>
-    <lastmod>2026-09-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/tarifs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/tarifs/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://docteursanak.com/sports-de-contact-et-laser/</loc>
     <lastmod>2026-08-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/sports-de-contact-et-laser/"/>
@@ -515,6 +507,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/laser-ogen-zwangerschap/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/laser-eyes-pregnancy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -524,6 +517,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/laser-ogen-zwangerschap/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/laser-eyes-pregnancy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -533,6 +527,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/laser-ogen-zwangerschap/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/laser-eyes-pregnancy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/laser-yeux-grossesse/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -542,6 +537,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/lieux-de-consultation/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/consultatielocaties/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/consultation-locations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/lieux-de-consultation/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -551,6 +547,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/lieux-de-consultation/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/consultatielocaties/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/consultation-locations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/lieux-de-consultation/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -560,6 +557,7 @@
     <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/lieux-de-consultation/"/>
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/consultatielocaties/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/consultation-locations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/lieux-de-consultation/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -748,6 +746,66 @@
     <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/make-up-wimpers-botox-oogoperatie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/makeup-lashes-botox-eye-surgery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/maquillage-cils-botox-operation-yeux/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/tarifs/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/tarieven/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/tarifs/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/nl/tarieven/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/tarieven/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/tarifs/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/en/prices/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/tarieven/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/tarifs/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/fonctionnaires-europeens-jsis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/europese-ambtenaren-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/eu-officials-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/nl/europese-ambtenaren-jsis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/europese-ambtenaren-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/eu-officials-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://docteursanak.com/en/eu-officials-jsis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="nl-be" href="https://docteursanak.com/nl/europese-ambtenaren-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docteursanak.com/en/eu-officials-jsis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docteursanak.com/fonctionnaires-europeens-jsis/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
