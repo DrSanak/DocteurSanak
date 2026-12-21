@@ -425,7 +425,7 @@ p,li,dd{text-wrap:pretty;}
 .mobile-section-title{font-size:.9375rem;letter-spacing:.08em;}
 .mobile-rdv{font-size:var(--fs-small);font-weight:600;padding:.9rem;min-height:48px;}
 /* Navigation compacte : avant que le menu ne se serre (libellés NL plus longs) */
-@media (max-width:1479px){
+@media (max-width:1339px){
   .nav-links{display:none !important;}
   .lang-switcher{display:flex !important;margin-left:auto;}
   .nav-menu-btn{display:block !important;position:static;}
@@ -600,3 +600,11 @@ table{max-width:100%;}
 .prose a.btn-primary{color:#fff;text-decoration:none;}
 .prose a.btn-secondary{color:var(--blue);text-decoration:none;}
 .nowrap{white-space:nowrap;}
+
+/* Entre 1340 et 1479 px : menu complet resserré à 14 px (choix du Dr Sanak, 21/12/2026) */
+@media (min-width:1340px) and (max-width:1479px){
+  .nav{gap:.75rem;padding:0 24px;}
+  .nav-links{gap:1rem;}
+  .nav-links a,.nav-links .nav-toggle{font-size:.875rem;}
+  .lang-switcher{margin-right:0;}
+}

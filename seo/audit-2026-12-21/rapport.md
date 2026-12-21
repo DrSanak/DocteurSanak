@@ -27,7 +27,7 @@ Documents liés, dans ce dossier `seo/` :
   - `home.css` perd ses 70 règles d'en-tête et de pied de page en double.
 - **En-tête identique partout** :
   - logo de 192 px de large sur ordinateur, 140 à 160 px sur mobile ; en-tête de 84 px, 68 px sur mobile ;
-  - menu à 16 px ; navigation compacte sous 1 480 px (le menu complet à 16 px demande cette largeur en néerlandais) ;
+  - menu complet à 16 px dès 1 480 px, resserré à 14 px entre 1 340 et 1 479 px (variante choisie par le Dr Sanak), menu repliable sous 1 340 px ;
   - le sélecteur de langue reste visible jusqu'à 600 px ;
   - le menu s'ouvre en panneau latéral sur tablette et ordinateur ;
   - sous 480 px, le bouton affiche « Rendez-vous » ; le libellé complet reste lu par les lecteurs d'écran.
