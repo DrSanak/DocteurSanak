@@ -159,14 +159,14 @@ function cartesRdv(lang) {
   return CENTRES.filter((c) => c.consultation || c.bilan).map((c) => {
     const tels = c.telephones.map((x) => `<a href="tel:${x.e164}">${esc(x.affiche)}</a> (${esc(x.libelle[lang])})`).join('<br>');
     const rosa = c.rosa.length
-      ? `\n          <p>${esc(r.rosaChoix.replace('{lieu}', c.court[lang]))}${c.rosa.map((m) => '<strong>' + esc(m[lang]) + '</strong>').join(lang === 'fr' ? ' ; ' : '; ')}.</p>
+      ? `\n          <p>${esc(r.rosaChoix.replace('{lieu}', c.court.fr))}${c.rosa.map((m) => '<strong>' + esc(m[lang]) + '</strong>').join(lang === 'fr' ? ' ; ' : '; ')}.</p>
           <a href="${ROSA[lang]}" target="_blank" rel="noopener" class="btn btn-primary">${esc(r.rosaBtn)} <span class="visually-hidden">(${esc(c.court[lang])})</span></a>`
       : `\n          <p><strong>${esc(r.parTel)}</strong></p>`;
     const acces = c.acces[lang] ? `\n          <p class="centre-acces"><strong>${esc(r.acces)}.</strong> ${esc(c.acces[lang])}</p>` : '';
     return `<!-- ${c.id.toUpperCase()} -->
         <div class="centre-carte">
           <h3>${esc(c.court[lang])} · ${esc(c.commune[lang])}</h3>
-          <p>${esc(c.rue[lang])}, ${c.codePostal} ${esc(c.commune[lang])}<br><strong>${esc(r.tel)} :</strong> ${tels}</p>
+          <p>${esc(c.rue[lang])}, ${c.codePostal} ${esc(c.commune[lang])}<br><strong>${esc(r.tel)}${lang === 'fr' ? ' :' : ':'}</strong> ${tels}</p>
           <p class="centre-bilan ${c.bilan ? 'oui' : 'non'}">${esc(c.bilan ? r.bilanOui : r.bilanNon)}</p>${acces}${rosa}
           <p><a class="lien" href="${mapsUrl(c)}" target="_blank" rel="noopener">${esc(r.itin)} →</a></p>
         </div>`;

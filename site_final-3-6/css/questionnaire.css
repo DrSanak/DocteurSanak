@@ -117,4 +117,4 @@
 .q-btn{font-size:var(--fs-small);font-weight:600;min-height:48px;border-width:2px;}
 .q-closing{font-size:var(--fs-box);}
 .q-error{font-size:var(--fs-small);font-weight:600;}
-.q-start{margin:var(--sp-2) 0 0;}
+.q-start{margin:var(--sp-2) 0 var(--sp-3);}

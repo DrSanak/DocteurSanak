@@ -218,7 +218,7 @@
 .step-badge { display: inline-block; font-size: 0.9375rem; font-weight: 500; padding: 2px 8px; border-radius: 8px; background: var(--green-light); color: var(--green); margin-top: 6px; }
 /* ─── CHIRURGIES BLOCK (fond bleu) ──────────────────────────────────── */
 .chirurgies-block { background: var(--blue); }
-.chirurgies-block .section-eyebrow { color: rgba(255,255,255,.5); }
+.chirurgies-block .section-eyebrow { color: rgba(255,255,255,.82); }
 .chirurgies-block .section-title { color: var(--white); }
 /* ─── CTA SECTION ────────────────────────────────────────────────────── */
 .cta-section {
@@ -226,7 +226,7 @@
   padding: var(--sp-6) var(--gutter);
   text-align: center;
 }
-.cta-section .section-eyebrow { color: rgba(255,255,255,.5); }
+.cta-section .section-eyebrow { color: rgba(255,255,255,.82); }
 .cta-section .section-title { color: var(--white); margin: 0 auto 12px; }
 .cta-section .section-sub { color: rgba(255,255,255,.7); margin: 0 auto 36px; }
 .cta-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }

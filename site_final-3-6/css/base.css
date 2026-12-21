@@ -560,7 +560,6 @@ html[data-contraste="renforce"] .hero-page{background:#fff;}
 .duo-sections{max-width:var(--max-w);margin:0 auto;padding:var(--sp-4) var(--gutter) var(--sp-2);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--sp-3);align-items:start;}
 .duo-sections > .section{padding:0 !important;}
 .duo-sections > .section > .inner{max-width:none;}
-.duo-sections > .section > .inner > div{height:100%;}
 .duo-sections li,.duo-sections dd{max-width:none;}
 @media (max-width:960px){ .duo-sections{grid-template-columns:1fr;padding-top:var(--sp-3);} }
 @media (max-width:600px){ .duo-sections{padding-left:1.25rem;padding-right:1.25rem;} .duo-sections > .section > .inner > div{padding:1.25rem !important;} }
@@ -608,3 +607,26 @@ table{max-width:100%;}
   .nav-links a,.nav-links .nav-toggle{font-size:.875rem;}
   .lang-switcher{margin-right:0;}
 }
+
+/* ═════ Contre-audit du 21/12/2026 : corrections ═════ */
+/* Texte réservé aux lecteurs d'écran (manquait hors accueil : le nom du centre s'affichait dans les boutons Rosa) */
+.visually-hidden{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+/* Boutons dans un texte courant : la règle des liens soulignés ne doit pas les repeindre */
+.prose a.btn-primary:not(.sup-ref):not(.card-item),a.btn-primary.btn{color:#fff;text-decoration:none;}
+.prose a.btn-secondary:not(.sup-ref):not(.card-item),a.btn-secondary.btn{color:var(--blue);text-decoration:none;}
+/* « L'essentiel » et « En pratique » : alignés sur la grille des autres sections, même hauteur */
+.duo-sections{max-width:calc(var(--max-w) + 2 * var(--gutter));align-items:start;}
+/* Étiquette de section sur fond bleu : contraste suffisant */
+.cta-section .section-eyebrow,.section-dark .section-eyebrow,[style*="background:var(--blue)"] .section-eyebrow{color:rgba(255,255,255,.82) !important;}
+/* Mesure de ligne : paragraphes longs hors .prose */
+.about-who p,.quote-block p,.q-intro p{max-width:var(--measure);}
+/* Pastille bilan : reste lisible si elle passe sur deux lignes */
+.centre-bilan{border-radius:var(--radius);}
+/* Très grande taille de texte sur petit écran : l'en-tête garde le menu visible */
+@media (max-width:600px){
+  html[data-taille] .nav-cta-link{display:none !important;}
+  html[data-taille] .nav-logo-img{width:136px;}
+  html[data-taille] .confort-btn{font-size:1rem;min-width:44px;height:44px;}
+}
+/* Bloc auteur : lien Rosa en bouton secondaire */
+.auteur-rdv{margin-top:.25rem;}
