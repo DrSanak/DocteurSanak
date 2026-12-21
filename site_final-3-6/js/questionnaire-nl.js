@@ -1,5 +1,7 @@
 /* Questionnaire pré-opératoire : libellés néerlandais. Les codes des options
    restent ceux de questionnaire-schema.js ; seul l'affichage change. */
+import { BILANS } from './centres.js';
+
 export default {
   ui: {
     stepOf: 'Stap {n} van {t}',
@@ -23,7 +25,7 @@ export default {
     lensWarn: 'De afspraak valt te vroeg om deze termijn te halen. Laat uw lenzen vanaf nu uit; sommige metingen moeten misschien worden herhaald.',
     doneTitle: 'Vragenlijst verzonden',
     doneThanks: 'Dank u. Uw antwoorden zijn aan Dr Sanak bezorgd om uw consultatie voor te bereiden.',
-    doneRdv: 'Afspraak op {date}, locatie {site}.',
+    doneRdv: 'Afspraak op {date}, {site}.',
     doneLens: 'Herinnering voor uw lenzen: {days} vóór de afspraak uit.',
     doneInfo: 'Het vooronderzoek duurt ongeveer een uur. De pupillen worden tijdens het onderzoek verwijd, waardoor het zicht dichtbij twee tot drie uur wazig is: u mag na afloop niet zelf rijden.',
     addCal: 'Afspraak aan mijn agenda toevoegen',
@@ -31,7 +33,7 @@ export default {
     calDesc: 'Preoperatief vooronderzoek. Ongeveer een uur. Pupilverwijding, niet zelf rijden na afloop.',
     siteLabel: 'Locatie',
   },
-  sites: { delta: 'Delta', 'parc-leopold': 'Parc Léopold', cavell: 'Cavell', lambermont: 'Lambermont', nivelles: 'Nijvel' },
+  sites: Object.fromEntries(BILANS.map((c) => [c.id, c.court.nl])),
   steps: {
     identite: { title: 'Uw afspraak' },
     yeux: { title: 'Uw ogen in het dagelijks leven', intro: 'Geef voor elk van de vier situaties eerst aan hoe vaak dit voorkomt en daarna hoeveel hinder het geeft.' },
@@ -44,7 +46,7 @@ export default {
     prenom: { label: 'Uw voornaam' },
     age: { label: 'Uw leeftijd', unit: 'jaar' },
     rdv: { label: 'Datum van de afspraak' },
-    site: { label: 'Consultatielocatie', placeholder: 'Kies een locatie', options: { nivelles: 'Nijvel' } },
+    site: { label: 'Locatie van het vooronderzoek', placeholder: 'Kies een locatie', options: Object.fromEntries(BILANS.map((c) => [c.id, c.court.nl])) },
 
     s1_freq: { heading: 'Droogheid, een gevoel van zand of een korreltje in het oog', sub: 'Hoe vaak?', options: { 0: 'nooit', 1: 'soms', 2: 'vaak', 3: 'voortdurend' } },
     s1_sev: { sub: 'Hoeveel hinder geeft dit?', options: { 0: 'geen hinder', 1: 'draaglijke hinder', 2: 'oncomfortabele hinder', 3: 'hinderlijk', 4: 'ondraaglijke hinder' } },

@@ -1,6 +1,6 @@
 # Dr Serdal Sanak, chirurgien ophtalmologue à Bruxelles
 
-> Site officiel du Dr Serdal Sanak, chirurgien ophtalmologue spécialisé en chirurgie réfractive (Femto-LASIK, PKR, ICL, PRELEX) et chirurgie de la cataracte à Bruxelles, Belgique. Lieu de consultation : Hôpital Delta Chirec à Auderghem.
+> Site officiel du Dr Serdal Sanak, chirurgien ophtalmologue spécialisé en chirurgie réfractive (Femto-LASIK, PKR, ICL, PRELEX) et chirurgie de la cataracte à Bruxelles, Belgique. Consultations dans quatre centres CHIREC à Bruxelles (City Clinic Louise, Hôpital Delta, Parc Léopold, Europe-Lambermont) ; bilan préopératoire à City Clinic Louise, à l'Hôpital Delta ou au Parc Léopold.
 
 ## Identité
 
@@ -30,11 +30,15 @@
 
 ## Lieux de consultation
 
-- CHIREC Hôpital Delta, Boulevard du Triomphe 201, 1160 Auderghem. Tél. 02 434 81 09. Site principal pour les bilans préopératoires.
-- CHIREC Centre médical Parc Léopold, Rue du Trône 100, 1050 Ixelles. Tél. 02 434 81 03. À proximité de la gare du Luxembourg et du Parlement européen.
-- CHIREC Centre médical Edith Cavell, Rue Général Lotz 37, 1180 Uccle. Tél. 02 434 81 01.
-- CHIREC Centre médical Europe Lambermont, Rue des Pensées 1, 1030 Schaerbeek. Tél. 02 434 24 11.
-- CHIREC Centre médical Jean Monnet, Avenue Jean Monnet 12, 1400 Nivelles. Tél. 02 434 79 11.
+<!-- centres:llms -->
+Consultations (4 centres) :
+- CHIREC Centre médical City Clinic Louise, Avenue Louise 235B, 1050 Ixelles. Tél. 02 434 20 00 (rendez-vous).
+- CHIREC Hôpital Delta, Boulevard du Triomphe 201, 1160 Auderghem. Tél. 02 434 81 09 (ophtalmologie).
+- CHIREC Centre médical du Parc Léopold, Rue du Trône 100, 1050 Ixelles. Tél. 02 434 81 03 (information patients du centre).
+- CHIREC Centre médical Europe-Lambermont, Rue des Pensées 1-5, 1030 Schaerbeek. Tél. 02 434 24 11 (rendez-vous, par téléphone uniquement).
+Bilans préopératoires (3 centres, pas à Europe-Lambermont) : City Clinic Louise, Hôpital Delta, Parc Léopold.
+Europe-Lambermont reçoit les consultations uniquement. Demandes de bilan : contact@docteursanak.com.
+<!-- /centres:llms -->
 - Profil Rosa : https://rosa.be/fr/hp/serdal-sanak/
 
 ## Formation et titres
@@ -66,10 +70,10 @@ Le Dr Sanak parle sept langues en consultation : français, anglais, néerlandai
 - Laser excimer pour Femto-LASIK et PKR
 - Implants intra-oculaires : ICL EVO de STAAR Surgical, gammes multifocaux et trifocaux pour PRELEX
 
-## Lieu de consultation
+## Horaire publié
 
 - **Hôpital Delta Chirec**, Boulevard du Triomphe 201, 1160 Auderghem, Bruxelles
-  - Consultation : samedi de 08:00 à 13:45
+  - Consultation : samedi de 09:00 à 11:00 (autres centres : créneaux sur Rosa ou par téléphone)
   - Réservation : https://rosa.be/fr/hp/serdal-sanak/
 
 ## Tarifs indicatifs des interventions
@@ -127,7 +131,7 @@ Bilan préopératoire facturé à part, partiellement remboursé selon la mutuel
 - https://docteursanak.com/nl/leeftijd-oogoperatie/ : Op welke leeftijd een oogoperatie (Nederlands)
 - https://docteursanak.com/en/makeup-lashes-botox-eye-surgery/ : Makeup, lashes, Botox and eye surgery (English)
 - https://docteursanak.com/nl/make-up-wimpers-botox-oogoperatie/ : Make-up, wimpers, botox en oogoperatie (Nederlands)
-- https://docteursanak.com/lieux-de-consultation/ : Les cinq centres CHIREC de consultation
+- https://docteursanak.com/lieux-de-consultation/ : Les quatre centres CHIREC de consultation, dont trois pour le bilan préopératoire
 
 ### Prise de rendez-vous
 - https://docteursanak.com/rendez-vous/ : Réservation en ligne
