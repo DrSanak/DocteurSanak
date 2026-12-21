@@ -109,3 +109,13 @@ Dans ce dossier :
 - `comparaison-en-tete-1363.jpg`, ainsi que les captures avant/après de l'accueil, de la page rendez-vous et du mobile.
 
 Les mesures brutes de départ sont dans `mesures-avant.json`.
+
+## Décisions du 21/12/2026 après la simulation
+
+- Menu à 14 px : accepté.
+- Longueur des pages : acceptée, le contenu est voulu.
+- Légendes des schémas : acceptées à leur taille actuelle.
+- Page rendez-vous : l'encadré devient « Durées et horaires » (FR), « Duur en openingsuren » (NL), « Duration and hours » (EN). Il ne garde que les durées et les horaires ; la liste des centres, la mention Rosa et le contact direct, déjà présents plus haut ou plus bas, sont retirés.
+- Accueil : la troisième personne puis le « je » sous « Qui suis-je » restent tels quels.
+- Contact direct : NL et EN reprennent la promesse française (« quelques jours ouvrés »).
+- Encadré ICL : la mention « à 12 mois » est retirée. Le nom d'auteur « Packer 2025 » reste à valider (document de validation médicale).
