@@ -16,6 +16,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CENTRES, CONSULTATIONS, BILANS, ROSA, CONTACT_EMAIL, adresse } from '../../site_final-3-6/js/centres.js';
+import { TARIFS, PAGE_TARIFS, INCLUS, EXCLUS, fourchette } from '../../site_final-3-6/js/tarifs.js';
+import { INTERVENTIONS, SPECIALITE } from '../../site_final-3-6/js/interventions.js';
 
 const SITE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'site_final-3-6');
 const VERIFIER = process.argv.includes('--verifier');
@@ -133,6 +135,89 @@ function llms() {
   ].join('\n');
 }
 
+/* ── Fiche « En pratique » des pages d'intervention ────────────────────── */
+const P = {
+  fr: {
+    titre: 'En pratique', medecin: 'Médecin', technique: 'Technique', nomMedical: 'Nom médical', region: 'Région et affiliation',
+    regionTxt: 'Bruxelles, CHIREC. Les interventions ont lieu au sein du réseau CHIREC.',
+    consult: 'Consultations', consultTxt: 'Quatre centres CHIREC à Bruxelles : ', bilan: 'Bilan préopératoire', bilanTxt: 'Trois centres : ',
+    jourMeme: 'À l\'Hôpital Delta, il peut se faire le jour même de la consultation.', adresses: 'Adresses et téléphones',
+    tarif: 'Tarif indicatif', comprend: 'Comprend : ', exclut: 'Non compris : ', valide: 'Valable jusqu\'au ', devis: 'Le devis précis est remis à l\'issue du bilan préopératoire.', detail: 'Détail des tarifs',
+    rdv: 'Prendre rendez-vous', rdvRosa: 'Sur Rosa, motif ', ou: ' ou ', parTel: ' : par téléphone, ', rosaLien: 'Prendre rendez-vous sur Rosa',
+    revision: 'Dernière relecture médicale', q: ['« ', ' »'],
+  },
+  nl: {
+    titre: 'In de praktijk', medecin: 'Arts', technique: 'Techniek', nomMedical: 'Medische naam', region: 'Regio en aansluiting',
+    regionTxt: 'Brussel, CHIREC. De ingrepen vinden plaats binnen het CHIREC-netwerk.',
+    consult: 'Consultaties', consultTxt: 'Vier CHIREC-centra in Brussel: ', bilan: 'Preoperatief vooronderzoek', bilanTxt: 'Drie centra: ',
+    jourMeme: 'In het Delta Ziekenhuis kan het dezelfde dag als de consultatie.', adresses: 'Adressen en telefoonnummers',
+    tarif: 'Indicatief tarief', comprend: 'Inbegrepen: ', exclut: 'Niet inbegrepen: ', valide: 'Geldig tot ', devis: 'De precieze kostenraming krijgt u na het preoperatieve vooronderzoek.', detail: 'Alle tarieven',
+    rdv: 'Afspraak maken', rdvRosa: 'Via Rosa, motief ', ou: ' of ', parTel: ': per telefoon, ', rosaLien: 'Afspraak maken via Rosa',
+    revision: 'Laatste medische nalezing', q: ['“', '”'],
+  },
+  en: {
+    titre: 'In practice', medecin: 'Doctor', technique: 'Technique', nomMedical: 'Medical name', region: 'Region and affiliation',
+    regionTxt: 'Brussels, CHIREC. Procedures take place within the CHIREC network.',
+    consult: 'Consultations', consultTxt: 'Four CHIREC centres in Brussels: ', bilan: 'Preoperative exam', bilanTxt: 'Three centres: ',
+    jourMeme: 'At Delta Hospital, it can be done the same day as the consultation.', adresses: 'Addresses and phone numbers',
+    tarif: 'Indicative price', comprend: 'Includes: ', exclut: 'Not included: ', valide: 'Valid until ', devis: 'The precise quote is given at the end of the preoperative exam.', detail: 'Full price list',
+    rdv: 'Book an appointment', rdvRosa: 'On Rosa, reason ', ou: ' or ', parTel: ': by phone, ', rosaLien: 'Book on Rosa',
+    revision: 'Last medical review', q: ['“', '”'],
+  },
+};
+const PAGES_DR = { fr: '/dr-serdal-sanak/', nl: '/nl/dr-serdal-sanak/', en: '/en/dr-serdal-sanak/' };
+const DT = 'font-size:14px;font-weight:600;color:var(--blue);margin:0;';
+const DD = 'font-size:16px;color:var(--text-mid);line-height:1.6;margin:2px 0 0;';
+const LIGNE = 'padding:12px 0;border-top:.5px solid var(--border);';
+const dateLongue = (iso, lang) => new Date(iso + 'T12:00:00Z').toLocaleDateString({ fr: 'fr-BE', nl: 'nl-BE', en: 'en-GB' }[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+function pratique(id, lang) {
+  const iv = INTERVENTIONS[id];
+  if (!iv) throw new Error('intervention inconnue : ' + id);
+  const p = P[lang];
+  const liste = (cs) => cs.map((c) => lieu(c, lang)).join(', ');
+  const ligne = (dt, dd) => `        <div style="${LIGNE}"><dt style="${DT}">${dt}</dt><dd style="${DD}">${dd}</dd></div>`;
+
+  const t = TARIFS[iv.tarif];
+  const f = fourchette(t, lang);
+  const tarif = f
+    ? esc(f) + (t.complement ? ', ' + esc(t.complement[lang]) : '') + '. ' + p.comprend + esc(INCLUS[lang]) + '. ' + p.exclut + esc(EXCLUS[lang]) + '.'
+      + (t.validite ? ' ' + p.valide + esc(dateLongue(t.validite, lang)) + '.' : '') + ' ' + p.devis
+    : esc(t.inami[lang]);
+
+  const motifs = iv.motifs.map((mid) => {
+    const centres = CONSULTATIONS.filter((c) => c.rosa.some((m) => m.id === mid));
+    if (!centres.length) return '';
+    const libelle = centres[0].rosa.find((m) => m.id === mid)[lang];
+    return p.q[0] + esc(libelle) + p.q[1] + ' (' + centres.map((c) => esc(c.court[lang])).join(', ') + ')';
+  }).filter(Boolean);
+  const parTel = CONSULTATIONS.filter((c) => !c.rosa.length).map((c) => esc(c.court[lang]) + p.parTel + esc(c.telephones[0].affiche));
+  const rdv = p.rdvRosa + motifs.join(p.ou) + '.' + parTel.map((x) => ' ' + x + '.').join('')
+    + `<br><a href="${ROSA[lang]}" target="_blank" rel="noopener">${p.rosaLien} →</a>`;
+
+  const lignes = [
+    ligne(p.medecin, `<a href="${PAGES_DR[lang]}">Dr Serdal Sanak</a>, ${esc(SPECIALITE[lang])}.`),
+    ligne(p.technique, esc(iv.courant[lang]) + '.<br>' + p.nomMedical + T[lang].sep + esc(iv.medical[lang]) + '.'),
+    ligne(p.region, esc(p.regionTxt)),
+    ligne(p.consult, p.consultTxt + liste(CONSULTATIONS) + '.'),
+    ligne(p.bilan, p.bilanTxt + liste(BILANS) + '. ' + esc(p.jourMeme) + `<br><a href="${PAGES_LIEUX[lang]}">${p.adresses} →</a>`),
+    ligne(p.tarif, tarif + `<br><a href="${PAGE_TARIFS[lang]}">${p.detail} →</a>`),
+    ligne(p.rdv, rdv),
+    iv.revision ? ligne(p.revision, `<time datetime="${iv.revision}">${esc(dateLongue(iv.revision, lang))}</time>`) : '',
+  ].filter(Boolean);
+
+  return `<section style="padding-top:16px;padding-bottom:8px;" class="section" aria-labelledby="en-pratique">
+  <div class="inner">
+    <div style="background:#F4F2EC;border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px 8px;">
+      <h2 id="en-pratique" style="font-family:var(--font-serif);font-size:19px;font-weight:400;color:var(--blue);margin:0 0 6px;">${p.titre}</h2>
+      <dl style="margin:0;">
+${lignes.join('\n')}
+      </dl>
+    </div>
+  </div>
+</section>`;
+}
+
 const GENERATEURS = {
   'lieux-essentiel': listeEssentiel, 'lieux-sections': sectionsLieux,
   'rdv-essentiel': listeEssentiel, 'rdv-cartes': cartesRdv,
@@ -193,6 +278,7 @@ for (const f of fichiers(SITE)) {
   const lang = rel.startsWith('nl' + path.sep) ? 'nl' : rel.startsWith('en' + path.sep) ? 'en' : 'fr';
   const avant = fs.readFileSync(f, 'utf8');
   let s = avant.replace(MARQUE, (m, a, nom, _c, z) => {
+    if (nom.startsWith('pratique-')) return a + pratique(nom.slice('pratique-'.length), lang) + z;
     if (!GENERATEURS[nom]) throw new Error(`${rel} : bloc inconnu ${nom}`);
     return a + GENERATEURS[nom](lang) + z;
   });
@@ -203,5 +289,15 @@ for (const f of fichiers(SITE)) {
     else { fs.writeFileSync(f, s); console.log('écrit :', rel); }
   }
 }
+const texte = (f) => fs.readFileSync(path.join(SITE, f, 'index.html'), 'utf8').replace(/<[^>]+>/g, ' ').replace(/&#39;|&rsquo;|’/g, '\'').replace(/\s+/g, ' ');
+let ecarts = 0;
+for (const lang of ['fr', 'nl', 'en']) {
+  const page = texte(PAGE_TARIFS[lang]);
+  for (const [k, t] of Object.entries(TARIFS)) {
+    const attendu = fourchette(t, lang) || t.inami[lang].replace(/\.$/, '');
+    if (!page.includes(attendu)) { ecarts++; console.log(`tarif ${k} (${lang}) absent de ${PAGE_TARIFS[lang]} : « ${attendu} »`); }
+  }
+}
+if (ecarts) process.exitCode = 1;
 console.log(VERIFIER ? `${modifies} fichier(s) à régénérer` : `${modifies} fichier(s) écrits`);
 if (VERIFIER && modifies) process.exit(1);
