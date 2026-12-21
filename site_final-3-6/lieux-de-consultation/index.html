@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lieux de consultation à Bruxelles · Dr Serdal Sanak</title>
 <meta name="description" content="Quatre centres CHIREC à Bruxelles : City Clinic Louise, Hôpital Delta, Parc Léopold et Europe-Lambermont. Bilan préopératoire dans les trois premiers. Dr Serdal Sanak.">
-<link rel="stylesheet" href="/css/base.css?v=20261026a">
+<script src="/js/site.js?v=20261221a"></script>
+<link rel="preload" href="/fonts/srcsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/srcserif400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css?v=20261221a">
 
 <link rel="canonical" href="https://docteursanak.com/lieux-de-consultation/">
 <link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/lieux-de-consultation/">
@@ -316,21 +319,22 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <nav class="nav transparent" id="nav" role="navigation">
   <a href="/" class="nav-logo"><img src="/images/logo.webp" alt="Docteur Sanak Bruxelles · Chirurgie réfractive et cataracte" width="500" height="151" fetchpriority="high" class="nav-logo-img"></a>
   <a href="/rendez-vous/" class="nav-rdv-mobile">Prendre rendez-vous</a>
   <ul class="nav-links">
     <li><a href="/">Accueil</a></li>
-    <li class="nav-item"><a href="#">Troubles visuels</a><div class="nav-dropdown"><a href="/myopie/">Myopie</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Troubles visuels</button><div class="nav-dropdown"><a href="/myopie/">Myopie</a>
 <a href="/hypermetropie/">Hypermétropie</a>
 <a href="/astigmatisme/">Astigmatisme</a>
 <a href="/presbytie/">Presbytie</a></div></li>
-    <li class="nav-item"><a href="#">Chirurgie laser</a><div class="nav-dropdown"><a href="/femtolasik/">Femto-LASIK</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Chirurgie laser</button><div class="nav-dropdown"><a href="/femtolasik/">Femto-LASIK</a>
 <a href="/pkr/">PKR</a>
 <a href="/pkr-vs-femtolasik/">PKR vs Femto-LASIK</a>
 <a href="/femtolasik-vs-icl/">Femto-LASIK vs ICL</a>
 <a href="/risques-laser/">Effets secondaires et risques de l'opération laser yeux</a></div></li>
-    <li class="nav-item"><a href="#">Situations particulières</a><div class="nav-dropdown"><a href="/sports-de-contact-et-laser/">Sports de contact et laser</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Situations particulières</button><div class="nav-dropdown"><a href="/sports-de-contact-et-laser/">Sports de contact et laser</a>
 <a href="/laser-yeux-grossesse/">Laser yeux et grossesse</a>
 <a href="/ozempic-mounjaro-yeux/">Ozempic, Mounjaro et les yeux</a>
 <a href="/secheresse-oculaire-et-chirurgie-refractive/">Sécheresse oculaire et chirurgie</a>
@@ -338,7 +342,7 @@
 <a href="/age-operation-yeux/">À quel âge se faire opérer</a>
 <a href="/maquillage-cils-botox-operation-yeux/">Maquillage, cils et Botox</a>
 <a href="/fonctionnaires-europeens-jsis/">Fonctionnaires européens (JSIS)</a></div></li>
-    <li class="nav-item"><a href="#">Chirurgie intra-oculaire</a><div class="nav-dropdown"><a href="/prelex/">PRELEX</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Chirurgie intra-oculaire</button><div class="nav-dropdown"><a href="/prelex/">PRELEX</a>
 <a href="/icl/">ICL</a>
 <a href="/cataracte/">Cataracte</a></div></li>
     <li><a href="/bilan/">Bilan</a></li>
@@ -347,7 +351,7 @@
 <div class="lang-switcher">
     <a href="/lieux-de-consultation/" class="active">FR</a>
   </div>
-    <a href="/rendez-vous/" class="nav-cta-link">Prendre rendez-vous</a>
+    <a href="/rendez-vous/" class="nav-cta-link"><span class="cta-long">Prendre rendez-vous</span><span class="cta-court" aria-hidden="true">Rendez-vous</span></a>
   <button class="nav-menu-btn" aria-label="Menu" id="menu-btn"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
@@ -376,26 +380,27 @@
   <a href="/rendez-vous/" class="mobile-rdv">Prendre rendez-vous</a>
 </div>
 
+<main id="contenu">
 <section class="hero-page">
   <div class="inner">
     <div class="hero-eyebrow fade-in">Lieux de consultation</div>
     <h1 class="hero-h1 fade-in fade-in-delay-1">Lieux de consultation du Dr Serdal Sanak</h1>
-    <p class="hero-sub fade-in fade-in-delay-2">Le Dr Serdal Sanak consulte dans quatre centres CHIREC à Bruxelles : City Clinic Louise (avenue Louise, Ixelles), l'Hôpital Delta (Auderghem), le Parc Léopold (Ixelles, à proximité de la gare du Luxembourg et du Parlement européen) et Europe-Lambermont (Schaerbeek). Le bilan préopératoire en chirurgie réfractive et <a href="/cataracte/">cataracte</a> se fait à City Clinic Louise, à l'Hôpital Delta ou au Parc Léopold. Europe-Lambermont reçoit les consultations uniquement.</p>
+    <p class="hero-sub fade-in fade-in-delay-2">Le Dr Serdal Sanak consulte dans quatre centres CHIREC à Bruxelles : City Clinic Louise (avenue Louise, Ixelles), l'Hôpital Delta (Auderghem), le Parc Léopold (Ixelles, à 300 m de la gare de Bruxelles-Luxembourg) et Europe-Lambermont (Schaerbeek). Le bilan préopératoire en chirurgie réfractive et <a href="/cataracte/">cataracte</a> se fait à City Clinic Louise, à l'Hôpital Delta ou au Parc Léopold. Europe-Lambermont reçoit les consultations uniquement.</p>
   </div>
 </section>
 
 <section style="padding-top:32px;padding-bottom:8px;" class="section">
   <div class="inner">
     <div style="background:#EAF2FA;border:.5px solid #B8D4EC;border-left:4px solid var(--blue);border-radius:var(--radius);padding:24px 28px;">
-      <h2 style="font-family:var(--font-serif);font-size:19px;font-weight:400;color:var(--blue);margin:0 0 14px;">L'essentiel</h2>
+      <h2 style="font-family:var(--font-serif);font-size:1.1875rem;font-weight:400;color:var(--blue);margin:0 0 14px;">L'essentiel</h2>
       <ul style="list-style:none;padding:0;margin:0;">
         <!-- centres:lieux-essentiel -->
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Consultations : </strong>City Clinic Louise (Ixelles), Hôpital Delta (Auderghem), Parc Léopold (Ixelles), Europe-Lambermont (Schaerbeek).</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Bilans préopératoires : </strong>City Clinic Louise (Ixelles), Hôpital Delta (Auderghem), Parc Léopold (Ixelles).</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Europe-Lambermont : </strong>consultations uniquement, pas de bilan préopératoire sur ce site.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Consultations : </strong>City Clinic Louise (Ixelles), Hôpital Delta (Auderghem), Parc Léopold (Ixelles), Europe-Lambermont (Schaerbeek).</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Bilans préopératoires : </strong>City Clinic Louise (Ixelles), Hôpital Delta (Auderghem), Parc Léopold (Ixelles).</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Europe-Lambermont : </strong>consultations uniquement, pas de bilan préopératoire sur ce site.</li>
         <!-- /centres:lieux-essentiel -->
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Prise de rendez-vous :</strong> plateforme Rosa (<a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" style="color:var(--blue);">rosa.be</a>) ou contact@docteursanak.com pour les demandes de bilan.</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">Techniques :</strong> Femto-LASIK, PKR, ICL, PRELEX, chirurgie de la cataracte.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Prise de rendez-vous :</strong> plateforme Rosa (<a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" style="color:var(--blue);">rosa.be</a>) ou contact@docteursanak.com pour les demandes de bilan.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">Techniques :</strong> Femto-LASIK, PKR, ICL, PRELEX, chirurgie de la cataracte.</li>
       </ul>
     </div>
   </div>
@@ -410,6 +415,7 @@
         <h2 class="section-title">CHIREC Centre médical City Clinic Louise, Ixelles</h2>
         <p><strong>Adresse.</strong> Avenue Louise 235B, 1050 Ixelles.<br><strong>Téléphone.</strong> 02 434 20 00 (rendez-vous).</p>
         <p><strong>Sur place.</strong> Consultations et bilans préopératoires.<br><strong>En ligne.</strong> Sur <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener">Rosa</a>, motifs proposés : première consultation ; consultation de suivi.</p>
+        <p>Tram 8 et 93, bus 38 et 60, arrêt Vleurgat, à 2 minutes à pied. Parking rue du Magistrat, avec accès direct au bâtiment.</p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=Centre+M%C3%A9dical+City+Clinic+Louise+Avenue+Louise+235B+1050+Ixelles" target="_blank" rel="noopener">Voir sur Google Maps →</a></p>
       </div>
     </div>
@@ -424,7 +430,7 @@
         <h2 class="section-title">CHIREC Hôpital Delta, Auderghem</h2>
         <p><strong>Adresse.</strong> Boulevard du Triomphe 201, 1160 Auderghem.<br><strong>Téléphone.</strong> 02 434 81 09 (ophtalmologie).</p>
         <p><strong>Sur place.</strong> Consultations et bilans préopératoires.<br><strong>En ligne.</strong> Sur <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener">Rosa</a>, motifs proposés : laser des yeux : suis-je candidat ? ; cataracte : bilan avant opération.</p>
-        <p>Sur le campus de l'hôpital Delta, au sud-est de Bruxelles. Accès en métro (ligne 5, station Delta) et en tram (ligne 8, arrêt Delta). Parking sur place.</p>
+        <p>Sur le campus de l'hôpital Delta, au sud-est de Bruxelles. Métro 5, station Delta ; bus 71 et 72, arrêt CHIREC. Parking sur place, accès par le boulevard du Triomphe.</p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=H%C3%B4pital+Delta+Chirec+Boulevard+du+Triomphe+201+Auderghem" target="_blank" rel="noopener">Voir sur Google Maps →</a></p>
       </div>
     </div>
@@ -439,7 +445,7 @@
         <h2 class="section-title">CHIREC Centre médical du Parc Léopold, Ixelles</h2>
         <p><strong>Adresse.</strong> Rue du Trône 100, 1050 Ixelles.<br><strong>Téléphone.</strong> 02 434 81 03 (information patients du centre).</p>
         <p><strong>Sur place.</strong> Consultations et bilans préopératoires.<br><strong>En ligne.</strong> Sur <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener">Rosa</a>, motifs proposés : première consultation ; consultation de suivi.</p>
-        <p>À proximité de la gare de Bruxelles-Luxembourg et du Parlement européen, pratique pour les patients qui travaillent dans le quartier européen.</p>
+        <p>Dans le quartier européen, à 300 m de la gare de Bruxelles-Luxembourg. Métro Trône (lignes 2 et 6) ; bus 34, 38, 80 et 95, arrêt Idalie. Parking payant rue d'Idalie.</p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=Centre+m%C3%A9dical+Parc+L%C3%A9opold+Rue+du+Tr%C3%B4ne+100+Ixelles" target="_blank" rel="noopener">Voir sur Google Maps →</a></p>
       </div>
     </div>
@@ -454,7 +460,7 @@
         <h2 class="section-title">CHIREC Centre médical Europe-Lambermont, Schaerbeek</h2>
         <p><strong>Adresse.</strong> Rue des Pensées 1-5, 1030 Schaerbeek.<br><strong>Téléphone.</strong> 02 434 24 11 (rendez-vous, par téléphone uniquement).</p>
         <p><strong>Sur place.</strong> Consultations uniquement. Le bilan préopératoire se fait à City Clinic Louise, à l'Hôpital Delta ou au Parc Léopold.<br><strong>En ligne.</strong> Pas de réservation en ligne pour ce site, rendez-vous par téléphone.</p>
-        <p>Au nord de Bruxelles, à proximité du boulevard Lambermont. Accessible en tram (lignes 55 et 92) et en bus.</p>
+        <p>Au nord de Bruxelles. Tram 7 et bus 64 et 65, arrêt Chazal, à 2 minutes à pied. Pas de parking propre au centre : stationnement payant en rue.</p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=Centre+m%C3%A9dical+Europe+Lambermont+Rue+des+Pens%C3%A9es+1+Schaerbeek" target="_blank" rel="noopener">Voir sur Google Maps →</a></p>
       </div>
     </div>
@@ -496,20 +502,21 @@
     <div style="display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;background:var(--white);border:.5px solid var(--border);border-radius:var(--radius-lg);padding:32px 36px;">
       <img src="/images/dr-sanak.webp" alt="Dr Serdal Sanak, chirurgien ophtalmologue" width="96" height="96" loading="lazy" style="width:96px;height:96px;border-radius:50%;object-fit:cover;flex-shrink:0;">
       <div style="flex:1;min-width:240px;">
-        <div style="font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Auteur de cette page</div>
-        <div style="font-family:var(--font-serif);font-size:22px;color:var(--blue);margin:0 0 4px;"><a href="/dr-serdal-sanak/" style="color:var(--blue);text-decoration:none;">Dr Serdal Sanak</a></div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:2px;">Chirurgien ophtalmologue · Chirurgie réfractive et cataracte</div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:2px;">Responsable de l'ophtalmologie · CHIREC Europe Lambermont, Parc Léopold, Edith Cavell et City Clinic Louise</div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:12px;">Réseau CHIREC, Bruxelles</div>
-        <div style="font-size:13px;color:var(--text-soft);line-height:1.6;margin-bottom:12px;">Diplômé de l'ULB, formé au CHU de Liège et au CHIREC. Diplôme européen d'ophtalmologie (FEBO). La chirurgie réfractive et la cataracte constituent l'essentiel de mon activité opératoire. Double spécialisation : laser cornéen (<a href="/femtolasik/">Femto-LASIK</a>, <a href="/pkr/">PKR</a>) et chirurgie intraoculaire (ICL, PRELEX, cataracte). Consultations en français, néerlandais, anglais, turc, kurde, persan et italien.</div>
-<div style="font-size:13px;color:var(--text-soft);margin-bottom:14px;">Membre : ESCRS · SBO · SFO · SAFIR</div>
-        <div style="font-size:13px;">
-          <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;">Prendre rendez-vous sur Rosa</a>
+        <div style="font-size:0.9375rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Auteur de cette page</div>
+        <div style="font-family:var(--font-serif);font-size:1.375rem;color:var(--blue);margin:0 0 4px;"><a href="/dr-serdal-sanak/" style="color:var(--blue);text-decoration:none;">Dr Serdal Sanak</a></div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:2px;">Chirurgien ophtalmologue · Chirurgie réfractive et cataracte</div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:2px;">Responsable de l'ophtalmologie · CHIREC Europe Lambermont, Parc Léopold, Edith Cavell et City Clinic Louise</div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:12px;">Réseau CHIREC, Bruxelles</div>
+        <div style="font-size:0.9375rem;color:var(--text-soft);line-height:1.6;margin-bottom:12px;">Diplômé de l'ULB, formé au CHU de Liège et au CHIREC. Diplôme européen d'ophtalmologie (FEBO). La chirurgie réfractive et la cataracte constituent l'essentiel de mon activité opératoire. Double spécialisation : laser cornéen (<a href="/femtolasik/">Femto-LASIK</a>, <a href="/pkr/">PKR</a>) et chirurgie intraoculaire (ICL, PRELEX, cataracte). Consultations en français, néerlandais, anglais, turc, kurde, persan et italien.</div>
+<div style="font-size:0.9375rem;color:var(--text-soft);margin-bottom:14px;">Membre : ESCRS · SBO · SFO · SAFIR</div>
+        <div style="font-size:0.9375rem;">
+          <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" class="btn btn-secondary auteur-rdv">Prendre rendez-vous sur Rosa</a>
         </div>
       </div>
     </div>
   </div>
 </section>
+</main>
 <footer class="footer"><div class="footer-inner"><img src="/images/logo-footer.webp" alt="Docteur Sanak · Bruxelles" width="527" height="160" loading="lazy" style="height:80px;width:auto;object-fit:contain;"><div class="footer-links"><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/">Accueil</a><a href="https://www.linkedin.com/in/serdal-sanak-38556b157/" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn Dr Serdal Sanak">LinkedIn</a></div><div class="footer-copy">© 2026 Dr Serdal Sanak · Chirurgien ophtalmologue à Bruxelles</div></div></footer>
 <script src="/js/base.js?v=20260828a" defer></script>
 </body>

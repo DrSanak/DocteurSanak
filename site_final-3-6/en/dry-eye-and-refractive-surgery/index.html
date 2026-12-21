@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dry eye and laser eye surgery · Dr Serdal Sanak</title>
 <meta name="description" content="41% of candidates have dry eye before surgery. How it is screened, treated first, and how it changes the choice between PRK, Femto-LASIK and ICL.">
-<link rel="stylesheet" href="/css/base.css?v=20261026a">
+<script src="/js/site.js?v=20261221a"></script>
+<link rel="preload" href="/fonts/srcsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/srcserif400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css?v=20261221a">
 
 <link rel="canonical" href="https://docteursanak.com/en/dry-eye-and-refractive-surgery/">
 <link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/secheresse-oculaire-et-chirurgie-refractive/">
@@ -505,27 +508,28 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#contenu">Skip to content</a>
 <nav class="nav transparent" id="nav" role="navigation">
   <a href="/en/" class="nav-logo"><img src="/images/logo.webp" alt="Doctor Sanak Brussels · Refractive and cataract surgery" width="500" height="151" fetchpriority="high" class="nav-logo-img"></a>
   <a href="/en/appointment/" class="nav-rdv-mobile">Book an appointment</a>
   <ul class="nav-links">
     <li><a href="/en/">Home</a></li>
-    <li class="nav-item"><a href="#">Refractive errors</a><div class="nav-dropdown"><a href="/en/myopia/">Myopia (nearsightedness)</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Refractive errors</button><div class="nav-dropdown"><a href="/en/myopia/">Myopia (nearsightedness)</a>
 <a href="/en/hyperopia/">Hyperopia (farsightedness)</a>
 <a href="/en/astigmatism/">Astigmatism</a>
 <a href="/en/presbyopia/">Presbyopia</a></div></li>
-    <li class="nav-item"><a href="#">Laser surgery</a><div class="nav-dropdown"><a href="/en/femto-lasik/">Femto-LASIK</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Laser surgery</button><div class="nav-dropdown"><a href="/en/femto-lasik/">Femto-LASIK</a>
 <a href="/en/prk/">PRK</a>
 <a href="/en/prk-vs-femto-lasik/">PRK vs Femto-LASIK</a>
 <a href="/en/femto-lasik-vs-icl/">Femto-LASIK vs ICL</a>
 <a href="/en/laser-risks/">Laser surgery side effects and risks</a></div></li>
-    <li class="nav-item"><a href="#">Special situations</a><div class="nav-dropdown"><a href="/en/laser-eyes-pregnancy/">Refractive surgery and pregnancy</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Special situations</button><div class="nav-dropdown"><a href="/en/laser-eyes-pregnancy/">Refractive surgery and pregnancy</a>
 <a href="/en/dry-eye-and-refractive-surgery/">Dry eye and refractive surgery</a>
 <a href="/en/fear-eye-surgery/">Fear of eye surgery</a>
 <a href="/en/age-eye-surgery/">What age for eye surgery</a>
 <a href="/en/makeup-lashes-botox-eye-surgery/">Makeup, lashes and Botox</a>
 <a href="/en/eu-officials-jsis/">EU officials (JSIS)</a></div></li>
-    <li class="nav-item"><a href="#">Intraocular surgery</a><div class="nav-dropdown"><a href="/en/prelex/">PRELEX</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Intraocular surgery</button><div class="nav-dropdown"><a href="/en/prelex/">PRELEX</a>
 <a href="/en/icl/">ICL</a>
 <a href="/en/cataract/">Cataract surgery</a></div></li>
     <li><a href="/en/preoperative-exam/">Preoperative exam</a></li>
@@ -538,7 +542,7 @@
     <span class="lang-sep">·</span>
     <a href="/en/dry-eye-and-refractive-surgery/" class="active">EN</a>
   </div>
-    <a href="/en/appointment/" class="nav-cta-link">Book an appointment</a>
+    <a href="/en/appointment/" class="nav-cta-link"><span class="cta-long">Book an appointment</span><span class="cta-court" aria-hidden="true">Book</span></a>
   <button class="nav-menu-btn" aria-label="Menu" id="menu-btn"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
@@ -568,6 +572,7 @@
   <a href="/en/appointment/" class="mobile-rdv">Book an appointment</a>
 </div>
 
+<main id="contenu">
 <section class="hero-page">
   <div class="inner">
     <div class="hero-eyebrow fade-in">Refractive surgery · Ocular surface</div>
@@ -579,15 +584,15 @@
 <section style="padding-top:32px;padding-bottom:8px;" class="section">
   <div class="inner">
     <div style="background:#EAF2FA;border:.5px solid #B8D4EC;border-left:4px solid var(--blue);border-radius:var(--radius);padding:24px 28px;">
-      <h2 style="font-family:var(--font-serif);font-size:19px;font-weight:400;color:var(--blue);margin:0 0 14px;">The essentials</h2>
+      <h2 style="font-family:var(--font-serif);font-size:1.1875rem;font-weight:400;color:var(--blue);margin:0 0 14px;">The essentials</h2>
       <ul style="list-style:none;padding:0;margin:0;">
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">How common:</strong> among 1,849 refractive surgery candidates, 41.4% had dry eye disease before any intervention.<sup><a href="#ref1" class="sup-ref">[1]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Contact lenses:</strong> 54.1% of wearers against 35.2% of non-wearers.<sup><a href="#ref1" class="sup-ref">[1]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">The sequence:</strong> treat the surface, re-measure, then decide. This is the logic of the ASCRS preoperative algorithm.<sup><a href="#ref3" class="sup-ref">[3]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">After laser:</strong> symptoms increase at 1, 3 and 6 months, then return to baseline at 12 months.<sup><a href="#ref4" class="sup-ref">[4]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">PRK or Femto-LASIK:</strong> corneal sensitivity returns to baseline at 1 month after PRK, against 6 months after LASIK.<sup><a href="#ref9" class="sup-ref">[9]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Chronic dry eye:</strong> uncommon after either technique. A low preoperative Schirmer score predicts it.<sup><a href="#ref5" class="sup-ref">[5]</a></sup></li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">ICL implants:</strong> at 5 to 15 years, tear film metrics match those of unoperated controls.<sup><a href="#ref6" class="sup-ref">[6]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">How common:</strong> among 1,849 refractive surgery candidates, 41.4% had dry eye disease before any intervention.<sup><a href="#ref1" class="sup-ref">[1]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Contact lenses:</strong> 54.1% of wearers against 35.2% of non-wearers.<sup><a href="#ref1" class="sup-ref">[1]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">The sequence:</strong> treat the surface, re-measure, then decide. This is the logic of the ASCRS preoperative algorithm.<sup><a href="#ref3" class="sup-ref">[3]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">After laser:</strong> symptoms increase at 1, 3 and 6 months, then return to baseline at 12 months.<sup><a href="#ref4" class="sup-ref">[4]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">PRK or Femto-LASIK:</strong> corneal sensitivity returns to baseline at 1 month after PRK, against 6 months after LASIK.<sup><a href="#ref9" class="sup-ref">[9]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Chronic dry eye:</strong> uncommon after either technique. A low preoperative Schirmer score predicts it.<sup><a href="#ref5" class="sup-ref">[5]</a></sup></li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">ICL implants:</strong> at 5 to 15 years, tear film metrics match those of unoperated controls.<sup><a href="#ref6" class="sup-ref">[6]</a></sup></li>
       </ul>
     </div>
   </div>
@@ -650,9 +655,9 @@
       </div>
       <div class="fade-in fade-in-delay-1">
         <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:22px 26px;">
-          <h3 style="font-family:var(--font-serif);font-size:17px;font-weight:400;color:var(--blue);margin:0 0 12px;">Before the exam</h3>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 10px;">Soft lenses come out 48 hours beforehand, rigid lenses one week. They temporarily deform the cornea and would distort topography.</p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">Report the eye drops you use, artificial tears included, along with any systemic treatment.</p>
+          <h3 style="font-family:var(--font-serif);font-size:1.0625rem;font-weight:400;color:var(--blue);margin:0 0 12px;">Before the exam</h3>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 10px;">Soft lenses come out 48 hours beforehand, rigid lenses one week. They temporarily deform the cornea and would distort topography.</p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">Report the eye drops you use, artificial tears included, along with any systemic treatment.</p>
         </div>
       </div>
     </div>
@@ -758,10 +763,10 @@
       </div>
       <div class="fade-in fade-in-delay-1">
         <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:22px 26px;">
-          <h3 style="font-family:var(--font-serif);font-size:17px;font-weight:400;color:var(--blue);margin:0 0 12px;">Three time horizons</h3>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 10px;"><strong style="color:var(--blue);">1 to 6 months</strong><br>Peak discomfort after corneal laser surgery. Preservative-free artificial tears, treatment of the meibomian glands where needed.</p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 10px;"><strong style="color:var(--blue);">12 months</strong><br>Reported dryness returns to baseline in the randomised LASIK versus PRK trial.</p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;"><strong style="color:var(--blue);">5 to 15 years</strong><br>Measurable signs persist after corneal laser surgery. ICL patients sit at the level of controls.</p>
+          <h3 style="font-family:var(--font-serif);font-size:1.0625rem;font-weight:400;color:var(--blue);margin:0 0 12px;">Three time horizons</h3>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 10px;"><strong style="color:var(--blue);">1 to 6 months</strong><br>Peak discomfort after corneal laser surgery. Preservative-free artificial tears, treatment of the meibomian glands where needed.</p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 10px;"><strong style="color:var(--blue);">12 months</strong><br>Reported dryness returns to baseline in the randomised LASIK versus PRK trial.</p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;"><strong style="color:var(--blue);">5 to 15 years</strong><br>Measurable signs persist after corneal laser surgery. ICL patients sit at the level of controls.</p>
         </div>
       </div>
     </div>
@@ -820,11 +825,11 @@
       </div>
       <div class="fade-in fade-in-delay-1">
         <div style="background:#EAF2FA;border:.5px solid #B8D4EC;border-left:4px solid var(--blue);border-radius:var(--radius);padding:22px 26px;">
-          <h3 style="font-family:var(--font-serif);font-size:17px;font-weight:400;color:var(--blue);margin:0 0 12px;">At 5-15 years</h3>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 8px;"><strong>Tear hyperosmolarity</strong></p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 6px;">Corneal laser · <strong style="color:var(--blue);">73%</strong></p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0 0 6px;">Unoperated controls · <strong style="color:var(--blue);">50%</strong></p>
-          <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">ICL group · <strong style="color:var(--green);">level of controls</strong></p>
+          <h3 style="font-family:var(--font-serif);font-size:1.0625rem;font-weight:400;color:var(--blue);margin:0 0 12px;">At 5-15 years</h3>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 8px;"><strong>Tear hyperosmolarity</strong></p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 6px;">Corneal laser · <strong style="color:var(--blue);">73%</strong></p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0 0 6px;">Unoperated controls · <strong style="color:var(--blue);">50%</strong></p>
+          <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">ICL group · <strong style="color:var(--green);">level of controls</strong></p>
         </div>
       </div>
     </div>
@@ -836,7 +841,7 @@
     <div class="section-eyebrow fade-in">Decision</div>
     <h2 class="section-title fade-in" id="how-severity-guides-the-choice">How severity guides the choice</h2>
     <div style="overflow-x:auto;margin-top:24px;">
-      <table style="width:100%;border-collapse:collapse;font-size:15px;">
+      <table style="width:100%;border-collapse:collapse;font-size:1.0625rem;">
         <thead>
           <tr style="background:#EAF2FA;border-bottom:.5px solid #B8D4EC;">
             <th style="text-align:left;padding:12px 14px;font-weight:600;color:var(--blue);">Dryness at the exam</th>
@@ -846,24 +851,24 @@
         </thead>
         <tbody>
           <tr style="border-bottom:.5px solid var(--border);">
-            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Mild</strong><br><span style="font-size:13px;">Common in contact lens wearers</span></td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;">Treat the surface, then measure again</td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;">All options remain open</td>
+            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Mild</strong><br><span style="font-size:0.9375rem;">Common in contact lens wearers</span></td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;">Treat the surface, then measure again</td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;">All options remain open</td>
           </tr>
           <tr style="border-bottom:.5px solid var(--border);">
-            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Moderate</strong><br><span style="font-size:13px;">Schirmer and staining altered</span></td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;">Extended preparation, treatment of the meibomian glands</td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;">Surface technique, <a href="/en/prk/">PRK</a></td>
+            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Moderate</strong><br><span style="font-size:0.9375rem;">Schirmer and staining altered</span></td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;">Extended preparation, treatment of the meibomian glands</td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;">Surface technique, <a href="/en/prk/">PRK</a></td>
           </tr>
           <tr>
-            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Marked</strong><br><span style="font-size:13px;">Established meibomian dysfunction</span></td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;">Specific management of the surface before any decision</td>
-            <td style="padding:12px 14px;color:var(--text-mid);font-size:15px;"><a href="/en/icl/">ICL implants</a>, which preserve innervation</td>
+            <td style="padding:12px 14px;color:var(--text-mid);"><strong style="color:var(--blue);">Marked</strong><br><span style="font-size:0.9375rem;">Established meibomian dysfunction</span></td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;">Specific management of the surface before any decision</td>
+            <td style="padding:12px 14px;color:var(--text-mid);font-size:1.0625rem;"><a href="/en/icl/">ICL implants</a>, which preserve innervation</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:14px;color:var(--text-soft);margin-top:16px;">Schirmer and staining weigh more in this decision than reported symptoms, since they predict lasting dryness.<sup><a href="#ref5" class="sup-ref">[5]</a></sup></p>
+    <p style="font-size:1rem;color:var(--text-soft);margin-top:16px;">Schirmer and staining weigh more in this decision than reported symptoms, since they predict lasting dryness.<sup><a href="#ref5" class="sup-ref">[5]</a></sup></p>
   </div>
 </section>
 
@@ -875,28 +880,28 @@
         <h2 class="section-title" id="what-patients-often-ask">What patients often ask</h2>
         <div style="margin-top:20px;">
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">I have dry eyes, can I still have surgery?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">In the great majority of cases, yes. Dry eye affects roughly four candidates in ten before any intervention. It changes the preparation and sometimes the choice of technique. The preoperative exam measures its severity and mechanism, treatment is started, then the measurements are repeated.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">I have dry eyes, can I still have surgery?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">In the great majority of cases, yes. Dry eye affects roughly four candidates in ten before any intervention. It changes the preparation and sometimes the choice of technique. The preoperative exam measures its severity and mechanism, treatment is started, then the measurements are repeated.</p>
           </div>
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Will laser surgery make my dryness permanent?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">Discomfort increases over the first months, then settles. In a randomised trial comparing LASIK and PRK within the same patients, reported dryness had returned to its preoperative level at 12 months. Chronic dry eye affects a small minority of patients, whichever technique is used.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Will laser surgery make my dryness permanent?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">Discomfort increases over the first months, then settles. In a randomised trial comparing LASIK and PRK within the same patients, reported dryness had returned to its preoperative level at 12 months. Chronic dry eye affects a small minority of patients, whichever technique is used.</p>
           </div>
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Which technique should I choose with dry eyes?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">Severity measured at the preoperative exam guides the choice. Mild dryness, once treated, leaves all options open. Moderate dryness points towards PRK. Marked dryness brings the ICL into discussion, since it preserves corneal innervation. The factor that signals lasting dryness, a low Schirmer score, is measured before surgery whichever technique is used.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Which technique should I choose with dry eyes?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">Severity measured at the preoperative exam guides the choice. Mild dryness, once treated, leaves all options open. Moderate dryness points towards PRK. Marked dryness brings the ICL into discussion, since it preserves corneal innervation. The factor that signals lasting dryness, a low Schirmer score, is measured before surgery whichever technique is used.</p>
           </div>
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Should dryness be treated before surgery?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">Yes, and this is set out in the ASCRS preoperative algorithm. Treatment improves postoperative comfort and makes the measurements used for surgical planning more reliable, since an irregular surface distorts topography and keratometry.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Should dryness be treated before surgery?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">Yes, and this is set out in the ASCRS preoperative algorithm. Treatment improves postoperative comfort and makes the measurements used for surgical planning more reliable, since an irregular surface distorts topography and keratometry.</p>
           </div>
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Are my contact lenses responsible for my dry eyes?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">They often contribute. Dry eye affected 54.1% of contact lens wearers against 35.2% of non-wearers in a series of 1,849 candidates. This is one reason lenses are stopped before the preoperative exam, 48 hours for soft lenses and one week for rigid ones.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Are my contact lenses responsible for my dry eyes?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">They often contribute. Dry eye affected 54.1% of contact lens wearers against 35.2% of non-wearers in a series of 1,849 candidates. This is one reason lenses are stopped before the preoperative exam, 48 hours for soft lenses and one week for rigid ones.</p>
           </div>
           <div style="background:var(--white);border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:14px;">
-            <h3 style="font-size:17px;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Do ICL implants avoid dry eye completely?</h3>
-            <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin:0;">They reduce it. A series of 117 eyes showed a deterioration in surface parameters at 1 month, with partial recovery at 3 months. At 5 to 15 years, by contrast, tear film metrics in ICL patients match those of unoperated controls, which is rarely seen after corneal laser surgery.</p>
+            <h3 style="font-size:1.0625rem;font-family:var(--font-serif);font-weight:400;color:var(--blue);margin:0 0 8px;">Do ICL implants avoid dry eye completely?</h3>
+            <p style="font-size:1.0625rem;color:var(--text-mid);line-height:1.75;margin:0;">They reduce it. A series of 117 eyes showed a deterioration in surface parameters at 1 month, with partial recovery at 3 months. At 5 to 15 years, by contrast, tear film metrics in ICL patients match those of unoperated controls, which is rarely seen after corneal laser surgery.</p>
           </div>
         </div>
       </div>
@@ -953,20 +958,21 @@
     <div style="display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;background:var(--white);border:.5px solid var(--border);border-radius:var(--radius-lg);padding:32px 36px;">
       <img src="/images/dr-sanak.webp" alt="Dr Serdal Sanak, ophthalmic surgeon" width="96" height="96" loading="lazy" style="width:96px;height:96px;border-radius:50%;object-fit:cover;flex-shrink:0;">
       <div style="flex:1;min-width:240px;">
-        <div style="font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Author of this page</div>
-        <div style="font-family:var(--font-serif);font-size:22px;color:var(--blue);margin:0 0 4px;"><a href="/en/dr-serdal-sanak/" style="color:var(--blue);text-decoration:none;">Dr Serdal Sanak</a></div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:2px;">Ophthalmic surgeon · Refractive and cataract surgery</div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:2px;">Ophthalmology lead · CHIREC Europe Lambermont, Parc Léopold, Edith Cavell and City Clinic Louise</div>
-        <div style="font-size:14px;color:var(--text-mid);margin-bottom:12px;">CHIREC network, Brussels</div>
-        <div style="font-size:13px;color:var(--text-soft);line-height:1.6;margin-bottom:12px;">Graduated from the ULB, trained at CHU de Liège and CHIREC. European Diploma in Ophthalmology (FEBO). Refractive and cataract surgery make up the bulk of my operating activity. Dual specialisation: corneal laser surgery (<a href="/en/femto-lasik/">Femto-LASIK</a>, <a href="/en/prk/">PRK</a>) and intraocular surgery (ICL, PRELEX, cataract). Consultations in French, Dutch, English, Turkish, Kurdish, Persian and Italian.</div>
-<div style="font-size:13px;color:var(--text-soft);margin-bottom:14px;">Member: ESCRS · SBO · SFO · SAFIR</div>
-        <div style="font-size:13px;">
-          <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;">Book an appointment on Rosa</a>
+        <div style="font-size:0.9375rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Author of this page</div>
+        <div style="font-family:var(--font-serif);font-size:1.375rem;color:var(--blue);margin:0 0 4px;"><a href="/en/dr-serdal-sanak/" style="color:var(--blue);text-decoration:none;">Dr Serdal Sanak</a></div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:2px;">Ophthalmic surgeon · Refractive and cataract surgery</div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:2px;">Ophthalmology lead · CHIREC Europe Lambermont, Parc Léopold, Edith Cavell and City Clinic Louise</div>
+        <div style="font-size:1rem;color:var(--text-mid);margin-bottom:12px;">CHIREC network, Brussels</div>
+        <div style="font-size:0.9375rem;color:var(--text-soft);line-height:1.6;margin-bottom:12px;">Graduated from the ULB, trained at CHU de Liège and CHIREC. European Diploma in Ophthalmology (FEBO). Refractive and cataract surgery make up the bulk of my operating activity. Dual specialisation: corneal laser surgery (<a href="/en/femto-lasik/">Femto-LASIK</a>, <a href="/en/prk/">PRK</a>) and intraocular surgery (ICL, PRELEX, cataract). Consultations in French, Dutch, English, Turkish, Kurdish, Persian and Italian.</div>
+<div style="font-size:0.9375rem;color:var(--text-soft);margin-bottom:14px;">Member: ESCRS · SBO · SFO · SAFIR</div>
+        <div style="font-size:0.9375rem;">
+          <a href="https://rosa.be/fr/hp/serdal-sanak/" target="_blank" rel="noopener" class="btn btn-secondary auteur-rdv">Book an appointment on Rosa</a>
         </div>
       </div>
     </div>
   </div>
 </section>
+</main>
 <footer class="footer"><div class="footer-inner"><img src="/images/logo-footer.webp" alt="Doctor Sanak · Brussels" width="527" height="160" loading="lazy" style="height:80px;width:auto;object-fit:contain;"><div class="footer-links"><a href="/en/legal/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/en/">Home</a><a href="https://www.linkedin.com/in/serdal-sanak-38556b157/" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn Dr Serdal Sanak">LinkedIn</a></div><div class="footer-copy">© 2026 Dr Serdal Sanak · Ophthalmic surgeon in Brussels</div></div></footer>
 <script src="/js/base.js?v=20260828a" defer></script>
 </body>

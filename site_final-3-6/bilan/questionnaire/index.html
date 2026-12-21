@@ -5,8 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Questionnaire pré-opératoire, chirurgie réfractive et Clear Lens Exchange, Dr Sanak Bruxelles</title>
 <meta name="description" content="Questionnaire à remplir avant le bilan de chirurgie réfractive ou de remplacement du cristallin. Cinq minutes, réponses transmises au Dr Sanak, rien n'est conservé sur le site.">
-<link rel="stylesheet" href="/css/base.css?v=20261026a">
-<link rel="stylesheet" href="/css/questionnaire.css?v=20260915a">
+<script src="/js/site.js?v=20261221a"></script>
+<link rel="preload" href="/fonts/srcsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/srcserif400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css?v=20261221a">
+<link rel="stylesheet" href="/css/questionnaire.css?v=20261221a">
 
 <link rel="canonical" href="https://docteursanak.com/bilan/questionnaire/">
 <link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/bilan/questionnaire/">
@@ -71,21 +74,22 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <nav class="nav transparent" id="nav" role="navigation">
   <a href="/" class="nav-logo"><img src="/images/logo.webp" alt="Docteur Sanak Bruxelles · Chirurgie réfractive et cataracte" width="500" height="151" fetchpriority="high" class="nav-logo-img"></a>
   <a href="/rendez-vous/" class="nav-rdv-mobile">Prendre rendez-vous</a>
   <ul class="nav-links">
     <li><a href="/">Accueil</a></li>
-    <li class="nav-item"><a href="#">Troubles visuels</a><div class="nav-dropdown"><a href="/myopie/">Myopie</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Troubles visuels</button><div class="nav-dropdown"><a href="/myopie/">Myopie</a>
 <a href="/hypermetropie/">Hypermétropie</a>
 <a href="/astigmatisme/">Astigmatisme</a>
 <a href="/presbytie/">Presbytie</a></div></li>
-    <li class="nav-item"><a href="#">Chirurgie laser</a><div class="nav-dropdown"><a href="/femtolasik/">Femto-LASIK</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Chirurgie laser</button><div class="nav-dropdown"><a href="/femtolasik/">Femto-LASIK</a>
 <a href="/pkr/">PKR</a>
 <a href="/pkr-vs-femtolasik/">PKR vs Femto-LASIK</a>
 <a href="/femtolasik-vs-icl/">Femto-LASIK vs ICL</a>
 <a href="/risques-laser/">Effets secondaires et risques de l'opération laser yeux</a></div></li>
-    <li class="nav-item"><a href="#">Situations particulières</a><div class="nav-dropdown"><a href="/sports-de-contact-et-laser/">Sports de contact et laser</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Situations particulières</button><div class="nav-dropdown"><a href="/sports-de-contact-et-laser/">Sports de contact et laser</a>
 <a href="/laser-yeux-grossesse/">Laser yeux et grossesse</a>
 <a href="/ozempic-mounjaro-yeux/">Ozempic, Mounjaro et les yeux</a>
 <a href="/secheresse-oculaire-et-chirurgie-refractive/">Sécheresse oculaire et chirurgie</a>
@@ -93,7 +97,7 @@
 <a href="/age-operation-yeux/">À quel âge se faire opérer</a>
 <a href="/maquillage-cils-botox-operation-yeux/">Maquillage, cils et Botox</a>
 <a href="/fonctionnaires-europeens-jsis/">Fonctionnaires européens (JSIS)</a></div></li>
-    <li class="nav-item"><a href="#">Chirurgie intra-oculaire</a><div class="nav-dropdown"><a href="/prelex/">PRELEX</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Chirurgie intra-oculaire</button><div class="nav-dropdown"><a href="/prelex/">PRELEX</a>
 <a href="/icl/">ICL</a>
 <a href="/cataracte/">Cataracte</a></div></li>
     <li><a href="/bilan/" class="active">Bilan</a></li>
@@ -106,7 +110,7 @@
     <span class="lang-sep">·</span>
     <a href="/en/preoperative-exam/questionnaire/">EN</a>
   </div>
-    <a href="/rendez-vous/" class="nav-cta-link">Prendre rendez-vous</a>
+    <a href="/rendez-vous/" class="nav-cta-link"><span class="cta-long">Prendre rendez-vous</span><span class="cta-court" aria-hidden="true">Rendez-vous</span></a>
   <button class="nav-menu-btn" aria-label="Menu" id="menu-btn"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
@@ -137,6 +141,7 @@
 <a href="/en/preoperative-exam/questionnaire/">English</a></div></div>
   <a href="/rendez-vous/" class="mobile-rdv">Prendre rendez-vous</a>
 </div>
+<main id="contenu">
 <section class="hero-page">
   <div class="inner">
     <div class="hero-eyebrow fade-in">Bilan préopératoire</div>
@@ -149,6 +154,7 @@
     <nav class="q-crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span>›</span><a href="/bilan/">Bilan préopératoire</a><span>›</span>Questionnaire pré-opératoire</nav>
     <div class="q-intro prose">
       <p>Vous avez rendez-vous pour un bilan en vue d'une chirurgie réfractive ou d'un remplacement du cristallin. Ce questionnaire est à remplir avant la consultation. Comptez cinq minutes.</p>
+      <p class="q-start"><a class="btn btn-primary" href="#le-questionnaire">Commencer le questionnaire</a></p>
       <p>Il porte sur le comportement de vos yeux au quotidien, le port éventuel de lentilles, vos traitements en cours et ce que vous attendez de l'opération. Ces éléments comptent pour préparer une chirurgie. Une sécheresse oculaire, par exemple, passe souvent inaperçue et se traite très bien à condition d'être repérée avant l'intervention. Les suites sont alors nettement plus confortables.</p>
       <p>Les réponses sont transmises directement au Dr Sanak et ne sont pas conservées sur ce site. Elles permettent d'arriver en consultation avec une vue déjà claire de votre situation et de garder le temps du bilan pour vos questions.</p>
     </div>
@@ -177,6 +183,7 @@
     </div>
   </div>
 </section>
+</main>
 <footer class="footer"><div class="footer-inner"><img src="/images/logo-footer.webp" alt="Docteur Sanak · Bruxelles" width="527" height="160" loading="lazy" style="height:80px;width:auto;object-fit:contain;"><div class="footer-links"><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/">Accueil</a><a href="https://www.linkedin.com/in/serdal-sanak-38556b157/" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn Dr Serdal Sanak">LinkedIn</a></div><div class="footer-copy">© 2026 Dr Serdal Sanak · Chirurgien ophtalmologue à Bruxelles</div></div></footer>
 <script src="/js/base.js?v=20260828a" defer></script>
 <script type="module" src="/js/questionnaire.js?v=20260915a"></script>

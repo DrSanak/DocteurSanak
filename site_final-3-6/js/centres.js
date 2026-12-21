@@ -62,7 +62,12 @@ export const CENTRES = [
       { id: 'suivi', fr: 'consultation de suivi', nl: 'opvolgconsultatie', en: 'follow-up consultation' },
     ],
     maps: 'Centre Médical City Clinic Louise Avenue Louise 235B 1050 Ixelles',
-    acces: { fr: '', nl: '', en: '' },
+    acces: {
+      fr: 'Tram 8 et 93, bus 38 et 60, arrêt Vleurgat, à 2 minutes à pied. Parking rue du Magistrat, avec accès direct au bâtiment.',
+      nl: 'Tram 8 en 93, bus 38 en 60, halte Vleurgat, op 2 minuten lopen. Parking in de rue du Magistrat, met rechtstreekse toegang tot het gebouw.',
+      en: 'Tram 8 and 93, bus 38 and 60, Vleurgat stop, a 2-minute walk. Parking on Rue du Magistrat with direct access to the building.',
+    },
+    // Accès vérifiés sur chirec.be et le fichier des lignes STIB le 21/12/2026.
   },
   {
     id: 'delta',
@@ -83,9 +88,9 @@ export const CENTRES = [
     ],
     maps: 'Hôpital Delta Chirec Boulevard du Triomphe 201 Auderghem',
     acces: {
-      fr: 'Sur le campus de l\'hôpital Delta, au sud-est de Bruxelles. Accès en métro (ligne 5, station Delta) et en tram (ligne 8, arrêt Delta). Parking sur place.',
-      nl: 'Op de campus van het ziekenhuis Delta, in het zuidoosten van Brussel. Bereikbaar met de metro (lijn 5, halte Delta) en de tram (lijn 8, halte Delta). Parking ter plaatse.',
-      en: 'On the Delta hospital campus in south-east Brussels. Access by metro (line 5, Delta station) and tram (line 8, Delta stop). On-site parking.',
+      fr: 'Sur le campus de l\'hôpital Delta, au sud-est de Bruxelles. Métro 5, station Delta ; bus 71 et 72, arrêt CHIREC. Parking sur place, accès par le boulevard du Triomphe.',
+      nl: 'Op de campus van het ziekenhuis Delta, in het zuidoosten van Brussel. Metro 5, station Delta; bus 71 en 72, halte CHIREC. Parking ter plaatse, bereikbaar via de Triomflaan.',
+      en: 'On the Delta hospital campus in south-east Brussels. Metro 5, Delta station; bus 71 and 72, CHIREC stop. On-site parking, entrance from Boulevard du Triomphe.',
     },
   },
   {
@@ -107,9 +112,9 @@ export const CENTRES = [
     ],
     maps: 'Centre médical Parc Léopold Rue du Trône 100 Ixelles',
     acces: {
-      fr: 'À proximité de la gare de Bruxelles-Luxembourg et du Parlement européen, pratique pour les patients qui travaillent dans le quartier européen.',
-      nl: 'Vlak bij het station Brussel-Luxemburg en het Europees Parlement, praktisch voor patiënten die in de Europese wijk werken.',
-      en: 'Close to Brussels-Luxembourg station and the European Parliament, convenient for patients who work in the European quarter.',
+      fr: 'Dans le quartier européen, à 300 m de la gare de Bruxelles-Luxembourg. Métro Trône (lignes 2 et 6) ; bus 34, 38, 80 et 95, arrêt Idalie. Parking payant rue d\'Idalie.',
+      nl: 'In de Europese wijk, op 300 m van het station Brussel-Luxemburg. Metro Troon (lijnen 2 en 6); bus 34, 38, 80 en 95, halte Idalie. Betaalparking in de rue d\'Idalie.',
+      en: 'In the European quarter, 300 m from Brussels-Luxembourg station. Metro Trône (lines 2 and 6); bus 34, 38, 80 and 95, Idalie stop. Paid parking on Rue d\'Idalie.',
     },
   },
   {
@@ -128,9 +133,9 @@ export const CENTRES = [
     rosa: [],
     maps: 'Centre médical Europe Lambermont Rue des Pensées 1 Schaerbeek',
     acces: {
-      fr: 'Au nord de Bruxelles, à proximité du boulevard Lambermont. Accessible en tram (lignes 55 et 92) et en bus.',
-      nl: 'In het noorden van Brussel, in de nabijheid van de Lambermontlaan. Bereikbaar met de tram (lijnen 55 en 92) en de bus.',
-      en: 'In the north of Brussels, close to Boulevard Lambermont. Accessible by tram (lines 55 and 92) and by bus.',
+      fr: 'Au nord de Bruxelles. Tram 7 et bus 64 et 65, arrêt Chazal, à 2 minutes à pied. Pas de parking propre au centre : stationnement payant en rue.',
+      nl: 'In het noorden van Brussel. Tram 7 en bus 64 en 65, halte Chazal, op 2 minuten lopen. Geen eigen parking: betalend parkeren op straat.',
+      en: 'In north Brussels. Tram 7 and bus 64 and 65, Chazal stop, a 2-minute walk. No dedicated car park: paid on-street parking.',
     },
   },
 ];

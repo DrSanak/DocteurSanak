@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oogarts Brussel Dr Serdal Sanak · Afspraak maken</title>
 <meta name="description" content="Een afspraak maken met Dr Serdal Sanak in Brussel: Delta Ziekenhuis Oudergem. Eerste consultatie op afspraak.">
-<link rel="stylesheet" href="/css/rendez-vous.css?v=20260828a">
+<script src="/js/site.js?v=20261221a"></script>
+<link rel="preload" href="/fonts/srcsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/srcserif400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css?v=20261221a">
+<link rel="stylesheet" href="/css/rendez-vous.css?v=20261221a">
 
 <link rel="canonical" href="https://docteursanak.com/nl/afspraak/">
 <link rel="alternate" hreflang="fr-be" href="https://docteursanak.com/rendez-vous/">
@@ -285,27 +289,28 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#contenu">Naar de inhoud</a>
 <nav class="nav transparent" id="nav" role="navigation">
   <a href="/nl/" class="nav-logo"><img src="/images/logo.webp" alt="Doctor Sanak Brussel · Refractieve chirurgie en staaroperatie" width="500" height="151" fetchpriority="high" class="nav-logo-img"></a>
   <a href="/nl/afspraak/" class="nav-rdv-mobile">Afspraak maken</a>
   <ul class="nav-links">
     <li><a href="/nl/">Home</a></li>
-    <li class="nav-item"><a href="#">Zichtproblemen</a><div class="nav-dropdown"><a href="/nl/bijziendheid/">Bijziendheid (myopie)</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Zichtproblemen</button><div class="nav-dropdown"><a href="/nl/bijziendheid/">Bijziendheid (myopie)</a>
 <a href="/nl/verziendheid/">Verziendheid (hypermetropie)</a>
 <a href="/nl/astigmatisme/">Astigmatisme</a>
 <a href="/nl/presbyopie/">Ouderdomsverziendheid (presbyopie)</a></div></li>
-    <li class="nav-item"><a href="#">Laserchirurgie</a><div class="nav-dropdown"><a href="/nl/femto-lasik/">Femto-LASIK</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Laserchirurgie</button><div class="nav-dropdown"><a href="/nl/femto-lasik/">Femto-LASIK</a>
 <a href="/nl/prk/">PRK</a>
 <a href="/nl/prk-vs-femto-lasik/">PRK vs Femto-LASIK</a>
 <a href="/nl/femto-lasik-vs-icl/">Femto-LASIK vs ICL</a>
 <a href="/nl/laser-risicos/">Bijwerkingen en risico's van een laseroperatie</a></div></li>
-    <li class="nav-item"><a href="#">Bijzondere situaties</a><div class="nav-dropdown"><a href="/nl/laser-ogen-zwangerschap/">Refractieve chirurgie en zwangerschap</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Bijzondere situaties</button><div class="nav-dropdown"><a href="/nl/laser-ogen-zwangerschap/">Refractieve chirurgie en zwangerschap</a>
 <a href="/nl/droge-ogen-en-refractieve-chirurgie/">Droge ogen en refractieve chirurgie</a>
 <a href="/nl/angst-oogoperatie/">Angst voor een oogoperatie</a>
 <a href="/nl/leeftijd-oogoperatie/">Op welke leeftijd laten opereren</a>
 <a href="/nl/make-up-wimpers-botox-oogoperatie/">Make-up, wimpers en Botox</a>
 <a href="/nl/europese-ambtenaren-jsis/">Europese ambtenaren (JSIS)</a></div></li>
-    <li class="nav-item"><a href="#">Intra-oculaire chirurgie</a><div class="nav-dropdown"><a href="/nl/prelex/">PRELEX</a>
+    <li class="nav-item"><button type="button" class="nav-toggle" aria-expanded="false">Intra-oculaire chirurgie</button><div class="nav-dropdown"><a href="/nl/prelex/">PRELEX</a>
 <a href="/nl/icl/">ICL</a>
 <a href="/nl/staaroperatie/">Staaroperatie (cataract)</a></div></li>
     <li><a href="/nl/vooronderzoek/">Vooronderzoek</a></li>
@@ -318,7 +323,7 @@
     <span class="lang-sep">·</span>
     <a href="/en/appointment/">EN</a>
   </div>
-  <a href="/nl/afspraak/" class="nav-cta-link">Afspraak maken</a>
+  <a href="/nl/afspraak/" class="nav-cta-link"><span class="cta-long">Afspraak maken</span><span class="cta-court" aria-hidden="true">Afspraak</span></a>
   <button class="nav-menu-btn" aria-label="Menu" id="menu-btn"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
@@ -347,29 +352,47 @@
 <a href="/en/appointment/">English</a></div></div>
   <a href="/nl/afspraak/" class="mobile-rdv">Afspraak maken</a>
 </div>
+<main id="contenu">
 <section class="hero-page">
   <div class="inner">
     <div class="hero-eyebrow fade-in">Contact</div>
     <h1 class="hero-h1 fade-in fade-in-delay-1">Een afspraak maken in Brussel</h1>
-    <p class="hero-sub fade-in fade-in-delay-2">Twee <a href="/nl/consultatielocaties/">consultatielocaties</a> in Brussel. Een eerste consultatie om te evalueren of chirurgie voor u een mogelijkheid is.</p>
+    <p class="hero-sub fade-in fade-in-delay-2">Consultaties in <a href="/nl/consultatielocaties/">vier CHIREC-centra</a> in Brussel, preoperatieve vooronderzoeken in drie ervan.</p>
   </div>
 </section>
+
+<!-- centres:rdv-chemins -->
+<section class="section chemins-section" aria-labelledby="chemins-titre">
+  <div class="inner">
+    <h2 id="chemins-titre" class="section-title">Wat wilt u doen?</h2>
+    <div class="chemins">
+    <div class="chemin">
+      <h3 class="chemin-titre">Een consultatie boeken</h3>
+      <p>Vier centra in Brussel. Online boeken via Rosa voor City Clinic Louise, Delta Ziekenhuis en Parc Léopold, telefonisch voor Europe-Lambermont.</p>
+      <div class="chemin-actions"><a class="btn btn-primary" href="#centres">Een centrum kiezen</a></div>
+    </div>
+    <div class="chemin">
+      <h3 class="chemin-titre">Een preoperatief vooronderzoek aanvragen</h3>
+      <p>Drie centra: City Clinic Louise, Delta Ziekenhuis en Parc Léopold. In het Delta Ziekenhuis kan het dezelfde dag volgen op de consultatie.</p>
+      <div class="chemin-actions"><a class="btn btn-secondary" href="#formulaire">Een vooronderzoek aanvragen</a></div>
+    </div>
+    <div class="chemin">
+      <h3 class="chemin-titre">Ik heb al een afspraak</h3>
+      <p>Lenzen stoppen, duur, begeleider: wat u moet voorzien. Vóór een vooronderzoek vult u de preoperatieve vragenlijst online in.</p>
+      <div class="chemin-actions"><a class="btn btn-secondary" href="#preparer">Me voorbereiden</a><a class="lien" href="/nl/vooronderzoek/vragenlijst/">Preoperatieve vragenlijst →</a></div>
+    </div>
+    </div>
+  </div>
+</section><!-- /centres:rdv-chemins -->
 
 <section style="padding-top:32px;padding-bottom:8px;" class="section">
   <div class="inner">
     <div style="background:#EAF2FA;border:.5px solid #B8D4EC;border-left:4px solid var(--blue);border-radius:var(--radius);padding:24px 28px;">
-      <h2 style="font-family:var(--font-serif);font-size:19px;font-weight:400;color:var(--blue);margin:0 0 14px;">Het essentiële om een afspraak te maken</h2>
+      <h2 style="font-family:var(--font-serif);font-size:1.1875rem;font-weight:400;color:var(--blue);margin:0 0 14px;">Duur en openingsuren</h2>
       <ul style="list-style:none;padding:0;margin:0;">
-        <!-- centres:rdv-essentiel -->
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Consultaties: </strong>City Clinic Louise (Elsene), Delta Ziekenhuis (Oudergem), Parc Léopold (Elsene), Europe-Lambermont (Schaarbeek).</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Preoperatieve vooronderzoeken: </strong>City Clinic Louise (Elsene), Delta Ziekenhuis (Oudergem), Parc Léopold (Elsene).</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Europe-Lambermont: </strong>enkel consultaties, geen preoperatief vooronderzoek op deze locatie.</li>
-        <!-- /centres:rdv-essentiel -->
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Screening-consultatie :</strong> 45 min. Laat uw contactlenzen uit zoals voor het vooronderzoek, voor betrouwbare metingen.</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Preoperatief onderzoek :</strong> 1 uur, in City Clinic Louise, het Delta Ziekenhuis of Parc Léopold. In het Delta Ziekenhuis kan het dezelfde dag als de consultatie.</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Afspraak maken :</strong> platform Rosa (rosa.be/fr/hp/serdal-sanak/).</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Direct contact :</strong> contact@docteursanak.com voor aanvragen cataract- of laseronderzoek.</li>
-        <li style="font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">Openingsuren :</strong> in het Delta Ziekenhuis, zaterdag 9:00 – 11:00. Voor de andere centra vindt u de tijdsloten via Rosa of per telefoon.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Screening-consultatie:</strong> 45 min. Laat uw contactlenzen uit zoals voor het vooronderzoek, voor betrouwbare metingen.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--blue);">Preoperatief onderzoek:</strong> 1 uur.</li>
+        <li style="font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:0;"><strong style="color:var(--blue);">Openingsuren:</strong> in het Delta Ziekenhuis, zaterdag 9:00 – 11:00. Voor de andere centra vindt u de tijdsloten via Rosa of per telefoon.</li>
       </ul>
     </div>
   </div>
@@ -381,40 +404,52 @@
     <div class="two-col">
       <div class="prose fade-in">
         <div class="section-eyebrow">De vier consultatielocaties</div>
-        <h2 class="section-title">Waar te beginnen?</h2>
+        <h2 class="section-title" id="centres">Waar te beginnen?</h2>
 
         <p style="margin-bottom:20px;">De consultaties vinden plaats in <a href="/nl/consultatielocaties/">vier CHIREC-centra</a> in Brussel. Het preoperatieve vooronderzoek gebeurt in City Clinic Louise, het Delta Ziekenhuis of Parc Léopold. Europe-Lambermont ontvangt enkel consultaties.</p>
 
         <!-- centres:rdv-cartes -->
 <!-- CITY-CLINIC-LOUISE -->
-        <div style="background:#F4F2EC;border-radius:var(--radius-lg);padding:24px 28px;margin-bottom:16px;border:.5px solid var(--border);">
-          <h3 style="color:var(--blue);margin-bottom:12px;">City Clinic Louise · Elsene</h3>
-          <p>Louizalaan 235B<br>1050 Elsene<br><strong>02 434 20 00</strong> (afspraken)</p>
-          <p style="margin-top:6px;font-size:14px;color:var(--text-soft);font-style:italic;">Consultaties en preoperatieve vooronderzoeken.</p>
-          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" style="display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:500;font-size:14px;margin-top:12px;transition:opacity .2s;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">Online een afspraak maken via Rosa →</a>
+        <div class="centre-carte">
+          <h3>City Clinic Louise · Elsene</h3>
+          <p>Louizalaan 235B, 1050 Elsene<br><strong>Telefoon:</strong> <a href="tel:+3224342000">02 434 20 00</a> (afspraken)</p>
+          <p class="centre-bilan oui">Preoperatief vooronderzoek: ja</p>
+          <p class="centre-acces"><strong>Bereikbaarheid.</strong> Tram 8 en 93, bus 38 en 60, halte Vleurgat, op 2 minuten lopen. Parking in de rue du Magistrat, met rechtstreekse toegang tot het gebouw.</p>
+          <p>Kies op Rosa de locatie &quot;City Clinic Louise&quot; en daarna een van deze motieven: <strong>eerste consultatie</strong>; <strong>opvolgconsultatie</strong>.</p>
+          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" class="btn btn-primary">Boeken via Rosa <span class="visually-hidden">(City Clinic Louise)</span></a>
+          <p><a class="lien" href="https://www.google.com/maps/search/?api=1&query=Centre+M%C3%A9dical+City+Clinic+Louise+Avenue+Louise+235B+1050+Ixelles" target="_blank" rel="noopener">Route via Google Maps →</a></p>
         </div>
 
         <!-- DELTA -->
-        <div style="background:#F4F2EC;border-radius:var(--radius-lg);padding:24px 28px;margin-bottom:16px;border:.5px solid var(--border);">
-          <h3 style="color:var(--blue);margin-bottom:12px;">Delta Ziekenhuis · Oudergem</h3>
-          <p>Triomflaan 201<br>1160 Oudergem<br><strong>02 434 81 09</strong> (oogheelkunde)</p>
-          <p style="margin-top:6px;font-size:14px;color:var(--text-soft);font-style:italic;">Consultaties en preoperatieve vooronderzoeken.</p>
-          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" style="display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:500;font-size:14px;margin-top:12px;transition:opacity .2s;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">Online een afspraak maken via Rosa →</a>
+        <div class="centre-carte">
+          <h3>Delta Ziekenhuis · Oudergem</h3>
+          <p>Triomflaan 201, 1160 Oudergem<br><strong>Telefoon:</strong> <a href="tel:+3224348109">02 434 81 09</a> (oogheelkunde)</p>
+          <p class="centre-bilan oui">Preoperatief vooronderzoek: ja</p>
+          <p class="centre-acces"><strong>Bereikbaarheid.</strong> Op de campus van het ziekenhuis Delta, in het zuidoosten van Brussel. Metro 5, station Delta; bus 71 en 72, halte CHIREC. Parking ter plaatse, bereikbaar via de Triomflaan.</p>
+          <p>Kies op Rosa de locatie &quot;Hôpital Delta&quot; en daarna een van deze motieven: <strong>laserbehandeling van de ogen: kom ik in aanmerking?</strong>; <strong>staar: vooronderzoek vóór de operatie</strong>.</p>
+          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" class="btn btn-primary">Boeken via Rosa <span class="visually-hidden">(Delta Ziekenhuis)</span></a>
+          <p><a class="lien" href="https://www.google.com/maps/search/?api=1&query=H%C3%B4pital+Delta+Chirec+Boulevard+du+Triomphe+201+Auderghem" target="_blank" rel="noopener">Route via Google Maps →</a></p>
         </div>
 
         <!-- PARC-LEOPOLD -->
-        <div style="background:#F4F2EC;border-radius:var(--radius-lg);padding:24px 28px;margin-bottom:16px;border:.5px solid var(--border);">
-          <h3 style="color:var(--blue);margin-bottom:12px;">Parc Léopold · Elsene</h3>
-          <p>Troonstraat 100<br>1050 Elsene<br><strong>02 434 81 03</strong> (patiënteninformatie van het centrum)</p>
-          <p style="margin-top:6px;font-size:14px;color:var(--text-soft);font-style:italic;">Consultaties en preoperatieve vooronderzoeken.</p>
-          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" style="display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:500;font-size:14px;margin-top:12px;transition:opacity .2s;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">Online een afspraak maken via Rosa →</a>
+        <div class="centre-carte">
+          <h3>Parc Léopold · Elsene</h3>
+          <p>Troonstraat 100, 1050 Elsene<br><strong>Telefoon:</strong> <a href="tel:+3224348103">02 434 81 03</a> (patiënteninformatie van het centrum)</p>
+          <p class="centre-bilan oui">Preoperatief vooronderzoek: ja</p>
+          <p class="centre-acces"><strong>Bereikbaarheid.</strong> In de Europese wijk, op 300 m van het station Brussel-Luxemburg. Metro Troon (lijnen 2 en 6); bus 34, 38, 80 en 95, halte Idalie. Betaalparking in de rue d'Idalie.</p>
+          <p>Kies op Rosa de locatie &quot;Parc Léopold&quot; en daarna een van deze motieven: <strong>eerste consultatie</strong>; <strong>opvolgconsultatie</strong>.</p>
+          <a href="https://rosa.be/nl/hp/serdal-sanak/" target="_blank" rel="noopener" class="btn btn-primary">Boeken via Rosa <span class="visually-hidden">(Parc Léopold)</span></a>
+          <p><a class="lien" href="https://www.google.com/maps/search/?api=1&query=Centre+m%C3%A9dical+Parc+L%C3%A9opold+Rue+du+Tr%C3%B4ne+100+Ixelles" target="_blank" rel="noopener">Route via Google Maps →</a></p>
         </div>
 
         <!-- LAMBERMONT -->
-        <div style="background:#F4F2EC;border-radius:var(--radius-lg);padding:24px 28px;margin-bottom:16px;border:.5px solid var(--border);">
-          <h3 style="color:var(--blue);margin-bottom:12px;">Europe-Lambermont · Schaarbeek</h3>
-          <p>Rue des Pensées 1-5<br>1030 Schaarbeek<br><strong>02 434 24 11</strong> (afspraken, enkel telefonisch)</p>
-          <p style="margin-top:6px;font-size:14px;color:var(--text-soft);font-style:italic;">Enkel consultaties. Afspraken per telefoon.</p>
+        <div class="centre-carte">
+          <h3>Europe-Lambermont · Schaarbeek</h3>
+          <p>Rue des Pensées 1-5, 1030 Schaarbeek<br><strong>Telefoon:</strong> <a href="tel:+3224342411">02 434 24 11</a> (afspraken, enkel telefonisch)</p>
+          <p class="centre-bilan non">Preoperatief vooronderzoek: nee, enkel consultaties</p>
+          <p class="centre-acces"><strong>Bereikbaarheid.</strong> In het noorden van Brussel. Tram 7 en bus 64 en 65, halte Chazal, op 2 minuten lopen. Geen eigen parking: betalend parkeren op straat.</p>
+          <p><strong>Afspraken enkel telefonisch.</strong></p>
+          <p><a class="lien" href="https://www.google.com/maps/search/?api=1&query=Centre+m%C3%A9dical+Europe+Lambermont+Rue+des+Pens%C3%A9es+1+Schaerbeek" target="_blank" rel="noopener">Route via Google Maps →</a></p>
         </div>
         <!-- /centres:rdv-cartes -->
 <!-- DIRECT CONTACT -->
@@ -423,10 +458,10 @@
           <p><a href="mailto:contact@docteursanak.com">contact@docteursanak.com</a></p>
           <p style="margin-top:10px;">Dit rechtstreekse contact is voorbehouden voor <strong>aanvragen voor een cataractvooronderzoek of een laservooronderzoek</strong>.</p>
           <p style="margin-top:10px;">Voor deze aanvragen schrijft u mij met als onderwerp: <em>"Aanvraag cataractvooronderzoek"</em> of <em>"Aanvraag laservooronderzoek"</em>.</p>
-          <p style="margin-top:10px;">Ik zal mijn best doen om u zo snel mogelijk in te plannen.</p>
+          <p style="margin-top:10px;">De aanvraag wordt binnen enkele werkdagen behandeld.</p>
         </div>
 
-        <h2 class="section-title" style="margin-top:40px;">Hoe u zich voorbereidt</h2>
+        <h2 class="section-title" id="preparer" style="margin-top:40px;">Hoe u zich voorbereidt</h2>
 
         <h3>Voor een eerste consultatie</h3>
         <p>Laat uw contactlenzen uit zoals voor het vooronderzoek: 48 uur voor zachte lenzen, ook torische, een week voor harde lenzen. Zo zijn de metingen het betrouwbaarst. U mag alleen komen en mag zelf met de auto vertrekken. Breng uw vorige brillenvoorschriften mee als u die hebt. Voorzie ongeveer 45 minuten.</p>
@@ -456,7 +491,7 @@
 </section>
 
 <!-- ── FORMULAIRE DE CONTACT ─────────────────────────────────────────── -->
-<section class="section">
+<section class="section" id="formulaire">
   <div class="inner">
     <div class="section-eyebrow fade-in">Contactformulier</div>
     <h2 class="section-title fade-in">Een bericht sturen</h2>
@@ -573,6 +608,7 @@
   </div>
 </section>
 
+</main>
 <footer class="footer"><div class="footer-inner"><img src="/images/logo-footer.webp" alt="Doctor Sanak · Brussel" width="527" height="160" loading="lazy" style="height:80px;width:auto;object-fit:contain;"><div class="footer-links"><a href="/nl/wettelijke-vermeldingen/">Wettelijke vermeldingen</a><a href="/nl/privacy/">Privacy</a><a href="/nl/">Home</a><a href="https://www.linkedin.com/in/serdal-sanak-38556b157/" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn Dr Serdal Sanak">LinkedIn</a></div><div class="footer-copy">© 2026 Dr Serdal Sanak · Oogarts in Brussel</div></div></footer>
 <script src="/js/base.js?v=20260828a" defer></script>
 <script src="/js/contact-form-nl.js?v=20260828a" defer></script>
