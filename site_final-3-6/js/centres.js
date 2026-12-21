@@ -58,8 +58,8 @@ export const CENTRES = [
       { affiche: '02 434 20 00', e164: '+3224342000', libelle: { fr: 'rendez-vous', nl: 'afspraken', en: 'appointments' } },
     ],
     rosa: [
-      { fr: 'première consultation', nl: 'eerste consultatie', en: 'first consultation' },
-      { fr: 'consultation de suivi', nl: 'opvolgconsultatie', en: 'follow-up consultation' },
+      { id: 'premiere', fr: 'première consultation', nl: 'eerste consultatie', en: 'first consultation' },
+      { id: 'suivi', fr: 'consultation de suivi', nl: 'opvolgconsultatie', en: 'follow-up consultation' },
     ],
     maps: 'Centre Médical City Clinic Louise Avenue Louise 235B 1050 Ixelles',
     acces: { fr: '', nl: '', en: '' },
@@ -78,8 +78,8 @@ export const CENTRES = [
       { affiche: '02 434 81 09', e164: '+3224348109', libelle: { fr: 'ophtalmologie', nl: 'oogheelkunde', en: 'ophthalmology' } },
     ],
     rosa: [
-      { fr: 'laser des yeux : suis-je candidat ?', nl: 'laserbehandeling van de ogen: kom ik in aanmerking?', en: 'laser eye surgery: am I a candidate?' },
-      { fr: 'cataracte : bilan avant opération', nl: 'staar: vooronderzoek vóór de operatie', en: 'cataract: preoperative exam' },
+      { id: 'laser-candidat', fr: 'laser des yeux : suis-je candidat ?', nl: 'laserbehandeling van de ogen: kom ik in aanmerking?', en: 'laser eye surgery: am I a candidate?' },
+      { id: 'cataracte-bilan', fr: 'cataracte : bilan avant opération', nl: 'staar: vooronderzoek vóór de operatie', en: 'cataract: preoperative exam' },
     ],
     maps: 'Hôpital Delta Chirec Boulevard du Triomphe 201 Auderghem',
     acces: {
@@ -102,8 +102,8 @@ export const CENTRES = [
       { affiche: '02 434 81 03', e164: '+3224348103', libelle: { fr: 'information patients du centre', nl: 'patiënteninformatie van het centrum', en: 'centre patient information' } },
     ],
     rosa: [
-      { fr: 'première consultation', nl: 'eerste consultatie', en: 'first consultation' },
-      { fr: 'consultation de suivi', nl: 'opvolgconsultatie', en: 'follow-up consultation' },
+      { id: 'premiere', fr: 'première consultation', nl: 'eerste consultatie', en: 'first consultation' },
+      { id: 'suivi', fr: 'consultation de suivi', nl: 'opvolgconsultatie', en: 'follow-up consultation' },
     ],
     maps: 'Centre médical Parc Léopold Rue du Trône 100 Ixelles',
     acces: {
