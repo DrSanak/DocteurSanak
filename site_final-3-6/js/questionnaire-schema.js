@@ -4,6 +4,8 @@
    langue ; NL et EN ne fournissent que des libellés (questionnaire-nl.js,
    questionnaire-en.js). */
 
+import { BILANS } from './centres.js';
+
 export const ENDPOINT = '/.netlify/functions/questionnaire';
 export const STEP_COUNT = 5;
 export const BRANCH_AGE = 45;
@@ -13,16 +15,13 @@ const YNDK = [['yes', 'oui'], ['no', 'non'], ['dk', 'je ne sais pas']];
 const FREQ = [['0', 'jamais'], ['1', 'parfois'], ['2', 'souvent'], ['3', 'en permanence']];
 const SEV = [['0', 'aucune gêne'], ['1', 'gêne tolérable'], ['2', 'gêne inconfortable'], ['3', 'gêne pénible'], ['4', 'gêne intolérable']];
 
-export const SITES = [
-  ['delta', 'Delta'],
-  ['parc-leopold', 'Parc Léopold'],
-  ['cavell', 'Cavell'],
-  ['lambermont', 'Lambermont'],
-  ['nivelles', 'Nivelles'],
-];
+/* Lieux proposés : uniquement les centres où le bilan préopératoire est
+   possible (source : centres.js). Europe-Lambermont, consultation seule,
+   n'y figure pas. */
+export const SITES = BILANS.map((c) => [c.id, c.court.fr]);
 
 /* Consigne d'arrêt des lentilles, en jours, alignée sur la page /bilan/. */
-export const LENS_STOP = { daily: 2, monthly: 2, toric: 7, rigid: 7, ortho: 7 };
+export const LENS_STOP = { daily: 2, monthly: 2, toric: 2, rigid: 7, ortho: 7 };
 
 function speed(n, heading) {
   return [
@@ -39,7 +38,7 @@ export const STEPS = [
       { id: 'prenom', type: 'text', label: 'Votre prénom', required: true, maxlen: 60, autocomplete: 'given-name' },
       { id: 'age', type: 'number', label: 'Votre âge', required: true, min: 18, max: 99, unit: 'ans' },
       { id: 'rdv', type: 'date', label: 'Date du rendez-vous', required: true },
-      { id: 'site', type: 'select', label: 'Site de consultation', required: true, options: SITES, placeholder: 'Choisir un site' },
+      { id: 'site', type: 'select', label: 'Lieu du bilan préopératoire', required: true, options: SITES, placeholder: 'Choisir un lieu' },
     ],
   },
   {
@@ -162,13 +161,13 @@ export const UI = {
   lensWarn: 'Le rendez-vous est trop proche pour respecter ce délai. Retirez vos lentilles dès maintenant ; certaines mesures devront peut-être être refaites.',
   doneTitle: 'Questionnaire envoyé',
   doneThanks: 'Merci. Vos réponses ont été transmises au Dr Sanak pour préparer votre consultation.',
-  doneRdv: 'Rendez-vous le {date}, site {site}.',
+  doneRdv: 'Rendez-vous le {date}, {site}.',
   doneLens: 'Rappel pour vos lentilles : arrêt {days} avant le rendez-vous.',
   doneInfo: 'Le bilan dure environ une heure. Les pupilles sont dilatées pendant l’examen, ce qui trouble la vision de près pendant deux à trois heures : il ne faut pas conduire au retour.',
   addCal: 'Ajouter le rendez-vous à mon agenda',
   calTitle: 'Bilan préopératoire, Dr Sanak',
   calDesc: 'Bilan préopératoire. Environ une heure. Dilatation des pupilles, pas de conduite au retour.',
-  siteLabel: 'Site',
+  siteLabel: 'Lieu',
 };
 
 /* Nombre de jours entre aujourd'hui (minuit local) et une date AAAA-MM-JJ. */

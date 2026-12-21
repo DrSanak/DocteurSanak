@@ -1,5 +1,7 @@
 /* Questionnaire pré-opératoire : libellés anglais. Les codes des options
    restent ceux de questionnaire-schema.js ; seul l'affichage change. */
+import { BILANS } from './centres.js';
+
 export default {
   ui: {
     stepOf: 'Step {n} of {t}',
@@ -23,15 +25,15 @@ export default {
     lensWarn: 'The appointment is too soon to allow this interval. Remove your lenses from now on; some measurements may have to be repeated.',
     doneTitle: 'Questionnaire sent',
     doneThanks: 'Thank you. Your answers have been passed on to Dr Sanak to prepare your consultation.',
-    doneRdv: 'Appointment on {date}, {site} site.',
+    doneRdv: 'Appointment on {date}, {site}.',
     doneLens: 'Reminder for your lenses: stop {days} before the appointment.',
     doneInfo: 'The exam takes about an hour. Your pupils are dilated during the exam, which blurs near vision for two to three hours: do not drive afterwards.',
     addCal: 'Add the appointment to my calendar',
     calTitle: 'Preoperative exam, Dr Sanak',
     calDesc: 'Preoperative exam. About one hour. Pupil dilation, no driving afterwards.',
-    siteLabel: 'Site',
+    siteLabel: 'Location',
   },
-  sites: { delta: 'Delta', 'parc-leopold': 'Parc Léopold', cavell: 'Cavell', lambermont: 'Lambermont', nivelles: 'Nivelles' },
+  sites: Object.fromEntries(BILANS.map((c) => [c.id, c.court.en])),
   steps: {
     identite: { title: 'Your appointment' },
     yeux: { title: 'Your eyes day to day', intro: 'For each of the four situations, say how often it happens, then how much discomfort it causes.' },
@@ -44,7 +46,7 @@ export default {
     prenom: { label: 'Your first name' },
     age: { label: 'Your age', unit: 'years' },
     rdv: { label: 'Date of the appointment' },
-    site: { label: 'Consultation site', placeholder: 'Choose a site' },
+    site: { label: 'Preoperative exam location', placeholder: 'Choose a location', options: Object.fromEntries(BILANS.map((c) => [c.id, c.court.en])) },
 
     s1_freq: { heading: 'Dryness, a gritty or sandy feeling in the eye', sub: 'How often?', options: { 0: 'never', 1: 'sometimes', 2: 'often', 3: 'constantly' } },
     s1_sev: { sub: 'How much discomfort does it cause?', options: { 0: 'no discomfort', 1: 'tolerable discomfort', 2: 'uncomfortable', 3: 'bothersome', 4: 'intolerable' } },

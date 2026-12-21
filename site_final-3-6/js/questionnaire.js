@@ -2,6 +2,7 @@
    Aucune réponse n'est conservée dans le navigateur ; tout est transmis à la
    fonction Netlify à l'envoi. Aucun score n'est calculé ici. */
 import * as S from './questionnaire-schema.js';
+import { centreById, adresse } from './centres.js';
 
 const LOCALES = { fr: 'fr-BE', nl: 'nl-BE', en: 'en-GB' };
 const lang = (document.documentElement.lang || 'fr').slice(0, 2);
@@ -36,6 +37,10 @@ function siteLabel(code) {
   if (T.sites[code]) return T.sites[code];
   for (const s of S.SITES) if (s[0] === code) return s[1];
   return code;
+}
+function siteLocation(code) {
+  const c = centreById(code);
+  return c ? c.nom[lang] + ', ' + adresse(c, lang) : siteLabel(code);
 }
 function fmtDate(iso) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
@@ -443,7 +448,7 @@ function downloadIcs(rdv, site) {
     'DTSTART;VALUE=DATE:' + d,
     'DTEND;VALUE=DATE:' + next,
     'SUMMARY:' + icsEscape(ui('calTitle')),
-    'LOCATION:' + icsEscape(siteLabel(site)),
+    'LOCATION:' + icsEscape(siteLocation(site)),
     'DESCRIPTION:' + icsEscape(ui('calDesc')),
     'END:VEVENT', 'END:VCALENDAR',
   ];
