@@ -22,8 +22,8 @@ import { INTERVENTIONS, SPECIALITE } from '../../site_final-3-6/js/interventions
 const SITE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'site_final-3-6');
 const VERIFIER = process.argv.includes('--verifier');
 
-const LI = 'font-size:17px;color:var(--text-mid);line-height:1.65;margin-bottom:8px;';
-const BTN = 'display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:500;font-size:14px;margin-top:12px;transition:opacity .2s;';
+const LI = 'font-size:1.0625rem;color:var(--text-mid);line-height:1.65;margin-bottom:8px;';
+const BTN = 'margin-top:12px;';
 
 const T = {
   fr: {
@@ -102,18 +102,73 @@ function sectionsLieux(lang) {
   }).join('\n\n');
 }
 
+const RDV = {
+  fr: {
+    chTitre: 'Que souhaitez-vous faire ?',
+    c1: 'Prendre une consultation', c1t: 'Quatre centres à Bruxelles. Réservation sur Rosa pour City Clinic Louise, l\'Hôpital Delta et le Parc Léopold, par téléphone pour Europe-Lambermont.', c1b: 'Choisir un centre',
+    c2: 'Demander un bilan préopératoire', c2t: 'Trois centres : City Clinic Louise, Hôpital Delta et Parc Léopold. À l\'Hôpital Delta, il peut suivre la consultation le jour même.', c2b: 'Faire une demande de bilan',
+    c3: 'J\'ai déjà rendez-vous', c3t: 'Lentilles à arrêter, durée, accompagnant : ce qu\'il faut prévoir. Avant un bilan, le questionnaire préopératoire se remplit en ligne.', c3b: 'Me préparer', c3q: 'Questionnaire préopératoire',
+    q: '/bilan/questionnaire/',
+    tel: 'Téléphone', bilanOui: 'Bilan préopératoire : oui', bilanNon: 'Bilan préopératoire : non, consultations uniquement',
+    rosaChoix: 'Sur Rosa, choisissez le lieu « {lieu} » puis l\'un de ces motifs : ', acces: 'Accès',
+    itin: 'Itinéraire sur Google Maps', rosaBtn: 'Réserver sur Rosa', parTel: 'Rendez-vous par téléphone uniquement.',
+  },
+  nl: {
+    chTitre: 'Wat wilt u doen?',
+    c1: 'Een consultatie boeken', c1t: 'Vier centra in Brussel. Online boeken via Rosa voor City Clinic Louise, Delta Ziekenhuis en Parc Léopold, telefonisch voor Europe-Lambermont.', c1b: 'Een centrum kiezen',
+    c2: 'Een preoperatief vooronderzoek aanvragen', c2t: 'Drie centra: City Clinic Louise, Delta Ziekenhuis en Parc Léopold. In het Delta Ziekenhuis kan het dezelfde dag volgen op de consultatie.', c2b: 'Een vooronderzoek aanvragen',
+    c3: 'Ik heb al een afspraak', c3t: 'Lenzen stoppen, duur, begeleider: wat u moet voorzien. Vóór een vooronderzoek vult u de preoperatieve vragenlijst online in.', c3b: 'Me voorbereiden', c3q: 'Preoperatieve vragenlijst',
+    q: '/nl/vooronderzoek/vragenlijst/',
+    tel: 'Telefoon', bilanOui: 'Preoperatief vooronderzoek: ja', bilanNon: 'Preoperatief vooronderzoek: nee, enkel consultaties',
+    rosaChoix: 'Kies op Rosa de locatie "{lieu}" en daarna een van deze motieven: ', acces: 'Bereikbaarheid',
+    itin: 'Route via Google Maps', rosaBtn: 'Boeken via Rosa', parTel: 'Afspraken enkel telefonisch.',
+  },
+  en: {
+    chTitre: 'What would you like to do?',
+    c1: 'Book a consultation', c1t: 'Four centres in Brussels. Online booking on Rosa for City Clinic Louise, Delta Hospital and Parc Léopold, by phone for Europe-Lambermont.', c1b: 'Choose a centre',
+    c2: 'Request a preoperative exam', c2t: 'Three centres: City Clinic Louise, Delta Hospital and Parc Léopold. At Delta Hospital it can follow the consultation on the same day.', c2b: 'Request an exam',
+    c3: 'I already have an appointment', c3t: 'Contact lenses to stop, duration, companion: what to plan. Before an exam, the preoperative questionnaire is filled in online.', c3b: 'Prepare my visit', c3q: 'Preoperative questionnaire',
+    q: '/en/preoperative-exam/questionnaire/',
+    tel: 'Phone', bilanOui: 'Preoperative exam: yes', bilanNon: 'Preoperative exam: no, consultations only',
+    rosaChoix: 'On Rosa, choose the location "{lieu}", then one of these reasons: ', acces: 'Getting there',
+    itin: 'Directions on Google Maps', rosaBtn: 'Book on Rosa', parTel: 'Appointments by phone only.',
+  },
+};
+
+function cheminsRdv(lang) {
+  const r = RDV[lang];
+  const carte = (titre, texte, liens) => `    <div class="chemin">
+      <h3 class="chemin-titre">${titre}</h3>
+      <p>${texte}</p>
+      <div class="chemin-actions">${liens}</div>
+    </div>`;
+  return `<section class="section chemins-section" aria-labelledby="chemins-titre">
+  <div class="inner">
+    <h2 id="chemins-titre" class="section-title">${r.chTitre}</h2>
+    <div class="chemins">
+${carte(esc(r.c1), esc(r.c1t), `<a class="btn btn-primary" href="#centres">${esc(r.c1b)}</a>`)}
+${carte(esc(r.c2), esc(r.c2t), `<a class="btn btn-secondary" href="#formulaire">${esc(r.c2b)}</a>`)}
+${carte(esc(r.c3), esc(r.c3t), `<a class="btn btn-secondary" href="#preparer">${esc(r.c3b)}</a><a class="lien" href="${r.q}">${esc(r.c3q)} →</a>`)}
+    </div>
+  </div>
+</section>`;
+}
+
 function cartesRdv(lang) {
-  const t = T[lang];
+  const r = RDV[lang];
   return CENTRES.filter((c) => c.consultation || c.bilan).map((c) => {
-    const tels = c.telephones.map((x) => `<strong>${esc(x.affiche)}</strong> (${esc(x.libelle[lang])})`).join('<br>');
-    const btn = c.rosa.length
-      ? `\n          <a href="${ROSA[lang]}" target="_blank" rel="noopener" style="${BTN}" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">${t.rosaBtn}</a>`
-      : '';
+    const tels = c.telephones.map((x) => `<a href="tel:${x.e164}">${esc(x.affiche)}</a> (${esc(x.libelle[lang])})`).join('<br>');
+    const rosa = c.rosa.length
+      ? `\n          <p>${esc(r.rosaChoix.replace('{lieu}', c.court[lang]))}${c.rosa.map((m) => '<strong>' + esc(m[lang]) + '</strong>').join(lang === 'fr' ? ' ; ' : '; ')}.</p>
+          <a href="${ROSA[lang]}" target="_blank" rel="noopener" class="btn btn-primary">${esc(r.rosaBtn)} <span class="visually-hidden">(${esc(c.court[lang])})</span></a>`
+      : `\n          <p><strong>${esc(r.parTel)}</strong></p>`;
+    const acces = c.acces[lang] ? `\n          <p class="centre-acces"><strong>${esc(r.acces)}.</strong> ${esc(c.acces[lang])}</p>` : '';
     return `<!-- ${c.id.toUpperCase()} -->
-        <div style="background:#F4F2EC;border-radius:var(--radius-lg);padding:24px 28px;margin-bottom:16px;border:.5px solid var(--border);">
-          <h3 style="color:var(--blue);margin-bottom:12px;">${esc(c.court[lang])} · ${esc(c.commune[lang])}</h3>
-          <p>${esc(c.rue[lang])}<br>${c.codePostal} ${esc(c.commune[lang])}<br>${tels}</p>
-          <p style="margin-top:6px;font-size:14px;color:var(--text-soft);font-style:italic;">${c.bilan ? t.cardBoth : t.cardConsult}</p>${btn}
+        <div class="centre-carte">
+          <h3>${esc(c.court[lang])} · ${esc(c.commune[lang])}</h3>
+          <p>${esc(c.rue[lang])}, ${c.codePostal} ${esc(c.commune[lang])}<br><strong>${esc(r.tel)} :</strong> ${tels}</p>
+          <p class="centre-bilan ${c.bilan ? 'oui' : 'non'}">${esc(c.bilan ? r.bilanOui : r.bilanNon)}</p>${acces}${rosa}
+          <p><a class="lien" href="${mapsUrl(c)}" target="_blank" rel="noopener">${esc(r.itin)} →</a></p>
         </div>`;
   }).join('\n\n        ');
 }
@@ -166,8 +221,8 @@ const P = {
   },
 };
 const PAGES_DR = { fr: '/dr-serdal-sanak/', nl: '/nl/dr-serdal-sanak/', en: '/en/dr-serdal-sanak/' };
-const DT = 'font-size:14px;font-weight:600;color:var(--blue);margin:0;';
-const DD = 'font-size:16px;color:var(--text-mid);line-height:1.6;margin:2px 0 0;';
+const DT = 'font-size:1rem;font-weight:600;color:var(--blue);margin:0;';
+const DD = 'font-size:1.0625rem;color:var(--text-mid);line-height:1.6;margin:2px 0 0;';
 const LIGNE = 'padding:12px 0;border-top:.5px solid var(--border);';
 const dateLongue = (iso, lang) => new Date(iso + 'T12:00:00Z').toLocaleDateString({ fr: 'fr-BE', nl: 'nl-BE', en: 'en-GB' }[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
@@ -209,7 +264,7 @@ function pratique(id, lang) {
   return `<section style="padding-top:16px;padding-bottom:8px;" class="section" aria-labelledby="en-pratique">
   <div class="inner">
     <div style="background:#F4F2EC;border:.5px solid var(--border);border-radius:var(--radius);padding:20px 24px 8px;">
-      <h2 id="en-pratique" style="font-family:var(--font-serif);font-size:19px;font-weight:400;color:var(--blue);margin:0 0 6px;">${p.titre}</h2>
+      <h2 id="en-pratique" style="font-family:var(--font-serif);font-size:var(--fs-h4);font-weight:400;color:var(--blue);margin:0 0 6px;">${p.titre}</h2>
       <dl style="margin:0;">
 ${lignes.join('\n')}
       </dl>
@@ -220,7 +275,7 @@ ${lignes.join('\n')}
 
 const GENERATEURS = {
   'lieux-essentiel': listeEssentiel, 'lieux-sections': sectionsLieux,
-  'rdv-essentiel': listeEssentiel, 'rdv-cartes': cartesRdv,
+  'rdv-essentiel': listeEssentiel, 'rdv-cartes': cartesRdv, 'rdv-chemins': cheminsRdv,
   'dr-cartes': cartesDr, llms: () => llms(),
 };
 
