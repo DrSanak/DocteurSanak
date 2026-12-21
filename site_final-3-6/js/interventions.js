@@ -31,12 +31,12 @@ export const INTERVENTIONS = {
   icl: {
     courant: { fr: 'Implant ICL', nl: 'ICL-implantaat', en: 'ICL implant' },
     medical: { fr: 'Implant phaque de chambre postérieure (Implantable Collamer Lens)', nl: 'Fakisch implantaat in de achterste oogkamer (Implantable Collamer Lens)', en: 'Posterior chamber phakic implant (Implantable Collamer Lens)' },
-    tarif: 'icl', motifs: ['premiere'], revision: null,
+    tarif: 'icl', motifs: ['laser-candidat', 'premiere'], revision: null,
   },
   prelex: {
     courant: { fr: 'PRELEX, implant multifocal', nl: 'PRELEX, multifocaal implantaat', en: 'PRELEX, multifocal implant' },
     medical: { fr: 'Remplacement du cristallin par un implant multifocal ou trifocal (PRESbyopic Lens EXchange)', nl: 'Vervanging van de ooglens door een multifocaal of trifocaal implantaat (PRESbyopic Lens EXchange)', en: 'Replacement of the crystalline lens with a multifocal or trifocal implant (PRESbyopic Lens EXchange)' },
-    tarif: 'prelex', motifs: ['premiere'], revision: null,
+    tarif: 'prelex', motifs: ['laser-candidat', 'premiere'], revision: null,
   },
   cataracte: {
     courant: { fr: 'Opération de la cataracte', nl: 'Staaroperatie', en: 'Cataract surgery' },
