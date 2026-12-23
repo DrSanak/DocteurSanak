@@ -1,0 +1,22 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['site_final-3-6/**.html', 'site_final-3-6/llms.txt']
+jobs:
+  signaler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Attendre la fin du déploiement Netlify
+        run: sleep 120
+      - name: Signaler les pages modifiées
+        run: |
+          FICHIERS=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'site_final-3-6/*.html' 'site_final-3-6/**/*.html' 'site_final-3-6/llms.txt' | sed 's#^site_final-3-6/##')
+          [ -z "$FICHIERS" ] && exit 0
+          node scripts/indexnow.mjs $FICHIERS
